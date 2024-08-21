@@ -1,4 +1,4 @@
-## Feature: Add Contact
+## Feature: Contact - Add
 
 ### Summary
 The "Add Contact" feature allows authenticated users with the `industry-user-admin` role to manage contacts for an operator. The feature includes adding new contacts, pre-populating information for existing BCIERS users, and confirming successful contact additions.
@@ -15,8 +15,23 @@ The "Add Contact" feature allows authenticated users with the `industry-user-adm
 - If the operation representative is a BCIERS user, their information is pre-populated in the form.
 - After submitting the form, a confirmation message indicates that the contact has been successfully added.
 
+## Feature: Contact Edit
 
-## Feature: Select an Operator
+### Summary
+The "Edit Contact" feature allows authenticated users with the `industry-user-admin` role to edit existing contact information associated with their operator. This feature includes navigating to a contact's details page, switching to editing mode, and confirming successful updates.
+
+### Story
+**As an** authenticated user with the `industry-user-admin` role,  
+**I want to** edit the details of an existing contact,  
+**So that** I can keep the contact information up-to-date for my operator.
+
+### Expected Results
+- The user can view contact details by clicking on a contact row in the "Contacts" table.
+- The user can click "edit" on the contact's details page, which makes the fields editable.
+- After making changes, the user can submit the updated information.
+- A confirmation message is displayed, indicating that the contact has been successfully edited.
+
+## Feature: Operator - Select an Operator
 
 ### Summary
 The "Select an Operator" feature guides new users through the process of selecting an operator within the administration dashboard. This ensures that users have correctly identified their operator so they can request access or proceed with other manage operator-related tasks.
@@ -39,7 +54,7 @@ The "Select an Operator" feature guides new users through the process of selecti
   - The user can request access or admin rights.
   - Upon submitting the request, the user sees a confirmation message, verifying that the request has been processed.
 
-## Feature: My Operator
+## Feature: Operator - My Opertor
 
 ### Summary
 The "My Operator" feature allows authenticated external users with the roles of `industry-user` or `industry-user-admin` to view and update their operator information. This includes the ability to edit existing details and provide new information as required during the registration process.

@@ -34,7 +34,7 @@ The "Contacts - Edit" feature allows authenticated users with the `industry-user
 ## Feature: Contacts - View - External
 
 ### Summary
-The "Contact - View" feature provides users with a contacts page that displays a filterable and searchable list of contacts. This allows users to efficiently locate and manage contact information.
+The "Contacts - View - External" feature provides users with a contacts page that displays a filterable and searchable list of contacts. This allows users to efficiently locate and manage contact information.
 
 ### Story
 **As a** authenticated user with the `industry-user` or `industry-user-admin` role,  
@@ -42,14 +42,13 @@ The "Contact - View" feature provides users with a contacts page that displays a
 **So that** I can easily find and manage contact information.
 
 ### Expected Results
-- After clicking on the contacts tile, the user is directed to the contacts page.
-- On the contacts page, the user can see a grid of contacts with columns: `First Name; Last Name; Business Email Address; Job Title; Actions`
+- After clicking on the contacts tile, the user is directed to the [External Contacts grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7763-4553&t=BzpzehtiXCvsBSWE-4)
 - The grid includes functionality for filtering and searching through the list of contacts.
 
 ## Feature: Contacts - View - Internal
 
 ### Summary
-The "Contact - View" feature provides users with a contacts page that displays a filterable and searchable list of contacts. This allows users to efficiently locate and manage contact information.
+The "Contact - View - Internal" feature provides users with a contacts page that displays a filterable and searchable list of contacts. This allows users to efficiently locate and manage contact information.
 
 ### Story
 **As a** authenticated user with the `cas_admin` or `cas_analyst` role,  
@@ -57,8 +56,8 @@ The "Contact - View" feature provides users with a contacts page that displays a
 **So that** I can easily find and manage contact information.
 
 ### Expected Results
-- After clicking on the contacts tile, the user is directed to the contacts page.
-- On the contacts page, the user can see a grid of contacts with columns: `First Name; Last Name; Business Email Address; Operator Legal Name; Actions`
+- After clicking on the contacts tile, the user is directed to the 
+[Internal Contacts grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7854-90&t=BzpzehtiXCvsBSWE-4).
 - The grid includes functionality for filtering and searching through the list of contacts.
 
 ## Feature: Facilities - Add
@@ -104,9 +103,24 @@ The "Facilities - View - External" feature allows industry users to view the fac
 **So that** I can access detailed information about each facility and manage them effectively.
 
 ### Expected Results
-- When clicking on the Facilities tile from the Operation Details page, the user is directed to the Facilities page.
+- When clicking on the Facilities link from the operation grid, the user is directed to the Facilities page.
 - On the Facilities page, the user sees a grid of facilities as per the design, with options to sort and search by columns.
 - When clicking on the "View Details" link for a facility, the user is redirected to the Facility Information page for that specific facility, as shown in the prototype.
+
+## Feature: Operations - View - External
+
+### Summary
+The "Operations - View - External" feature allows industry users to view the operations associated with an industry. Users can sort and search operations and access detailed information for each operation.
+
+### Story
+**As an** authenticated user with the `industry-user` or `industry-user-admin` role,    
+**I want to** view the operations associated with my operator,  
+**So that** I can access detailed information about each operation and manage them effectively.
+
+### Expected Results
+- When clicking on the Operations tile from the dashboard, the user is directed to the Operations page.
+- On the Operations page, the user sees a grid of operations as per the design, with options to sort and search by columns.
+
 
 ## Feature: Operator - Select an Operator
 

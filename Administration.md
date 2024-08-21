@@ -4,7 +4,7 @@
 The "Contacts - Add" feature allows authenticated users with to manage contacts for an operator. The feature includes adding new contacts, pre-populating information for existing BCIERS users, and confirming successful contact additions.
 
 ### Story
-**As an** authenticated user with the `industry_user_admin` role,  
+**As an** authorized user with the `industry_user_admin` role,  
 **I want to** manage and add new contacts for my operator,  
 **So that** I can efficiently handle and update the contact information associated with my operations.
 
@@ -21,7 +21,7 @@ The "Contacts - Add" feature allows authenticated users with to manage contacts 
 The "Contacts - Edit" feature allows authenticated users to edit existing contact information associated with their operator. This feature includes navigating to a contact's details page, switching to editing mode, and confirming successful updates.
 
 ### Story
-**As an** authenticated user with the `industry_user_admin` role,  
+**As an** authorized user with the `industry_user_admin` role,  
 **I want to** edit the details of an existing contact,  
 **So that** I can keep the contact information up-to-date for my operator.
 
@@ -66,7 +66,7 @@ The "Contacts - View - External" feature provides authenticated users with a con
 The "Facilities - Add" feature enables authenticated users to add new facilities by filling out the required information in the facility form.
 
 ### Story
-**As an** authenticated user with the `industry_user`or `industry_user_admin` role,   
+**As an** authorized user with the `industry_user`or `industry_user_admin` role,   
 **I want to** fill out and submit registration information for new facilities,  
 **So that** I can add new facilities to the system.
 
@@ -82,7 +82,7 @@ The "Facilities - Add" feature enables authenticated users to add new facilities
 The "Facilities - Edit" feature allows authenticated users to modify details of their facilities. Users can navigate to a facility's details page, enter edit mode, and save their changes.
 
 ### Story
-**As an** authenticated user with the `industry_user`or `industry_user_admin` role, 
+**As an** authorized user with the `industry_user`or `industry_user_admin` role, 
 **I want to** edit the details of my facility,  
 **So that** I can update facility information as needed.
 
@@ -98,7 +98,7 @@ The "Facilities - Edit" feature allows authenticated users to modify details of 
 The "Facilities - View - External" feature allows authenticated users to view the facilities associated with an operation. Users can sort and search facilities, and access detailed information for each facility.
 
 ### Story
-**As an** authenticated user with the `industry_user`or `industry_user_admin` role,    
+**As an** authorized user with the `industry_user`or `industry_user_admin` role,    
 **I want to** view the facilities of an operation,  
 **So that** I can access detailed information about each facility and manage them effectively.
 
@@ -113,7 +113,7 @@ The "Facilities - View - External" feature allows authenticated users to view th
 The "Operations - View - External" feature allows authenticated users to view the operations associated with an industry. 
 
 ### Story
-**As an** authenticated user with the `industry_user` or `industry_user_admin` role,    
+**As an** authorized user with the `industry_user` or `industry_user_admin` role,    
 **I want to** view the operations associated with my operator,  
 **So that** I can access detailed information about each operation and manage them effectively.
 
@@ -127,7 +127,7 @@ The "Operations - View - External" feature allows authenticated users to view th
 The "Operations - View - Internal" feature allows authenticated users to view the operations associated with an industry.
 
 ### Story
-**As an** authenticated user with the `cas_admin` or `cas_analyst` role,    
+**As an** authorized user with the `cas_admin` or `cas_analyst` role,    
 **I want to** view the operations,  
 **So that** I can access detailed information about each operation.
 
@@ -165,7 +165,7 @@ The "Operator - Select an Operator" feature guides authenticated users through t
 The "Operator - My Operator" feature allows authenticated external users with the roles of `industry_user` or `industry_user_admin` to view and update their operator information. This includes the ability to edit existing details and provide new information as required during the registration process.
 
 ### Story
-**As an** authenticated user with the `industry_user` or `industry_user_admin` role,  
+**As an** authorized user with the `industry_user` or `industry_user_admin` role,  
 **I want to** view and update my operator's information,  
 **So that** I can ensure that all operator details are accurate and complete.
 

@@ -1,7 +1,7 @@
 ## Feature: Contacts - Add
 
 ### Summary
-The "Contacts - Add" feature allows authenticated users with the `industry_user_admin` role to manage contacts for an operator. The feature includes adding new contacts, pre-populating information for existing BCIERS users, and confirming successful contact additions.
+The "Contacts - Add" feature allows authenticated users with to manage contacts for an operator. The feature includes adding new contacts, pre-populating information for existing BCIERS users, and confirming successful contact additions.
 
 ### Story
 **As an** authenticated user with the `industry_user_admin` role,  
@@ -18,7 +18,7 @@ The "Contacts - Add" feature allows authenticated users with the `industry_user_
 ## Feature: Contacts - Edit
 
 ### Summary
-The "Contacts - Edit" feature allows authenticated users with the `industry_user_admin` role to edit existing contact information associated with their operator. This feature includes navigating to a contact's details page, switching to editing mode, and confirming successful updates.
+The "Contacts - Edit" feature allows authenticated users to edit existing contact information associated with their operator. This feature includes navigating to a contact's details page, switching to editing mode, and confirming successful updates.
 
 ### Story
 **As an** authenticated user with the `industry_user_admin` role,  
@@ -34,7 +34,7 @@ The "Contacts - Edit" feature allows authenticated users with the `industry_user
 ## Feature: Contacts - View - External
 
 ### Summary
-The "Contacts - View - External" feature provides users with a contacts page that displays a filterable and searchable list of contacts. This allows users to efficiently locate and manage contact information.
+The "Contacts - View - External" feature provides authenticated users with a contacts grid to efficiently locate and manage contact information.
 
 ### Story
 **As a** authenticated user with the `industry_user` or `industry_user_admin` role,  
@@ -48,7 +48,7 @@ The "Contacts - View - External" feature provides users with a contacts page tha
 ## Feature: Contacts - View - Internal
 
 ### Summary
-The "Contact - View - Internal" feature provides users with a contacts page that displays a filterable and searchable list of contacts. This allows users to efficiently locate and manage contact information.
+The "Contacts - View - External" feature provides authenticated users with a contacts grid to efficiently locate and manage contact information.
 
 ### Story
 **As a** authenticated user with the `cas_admin` or `cas_analyst` role,  
@@ -63,7 +63,7 @@ The "Contact - View - Internal" feature provides users with a contacts page that
 ## Feature: Facilities - Add
 
 ### Summary
-The "Facilities - Add" feature enables external users to register new facilities by filling out the required information through a dedicated form.
+The "Facilities - Add" feature enables authenticated users to add new facilities by filling out the required information in the facility form.
 
 ### Story
 **As an** authenticated user with the `industry_user`or `industry_user_admin` role,   
@@ -79,7 +79,7 @@ The "Facilities - Add" feature enables external users to register new facilities
 ## Feature: Facilities - Edit
 
 ### Summary
-The "Facilities - Edit" feature allows external users to modify details of their facilities. Users can navigate to a facility's details page, enter edit mode, and save their changes.
+The "Facilities - Edit" feature allows authenticated users to modify details of their facilities. Users can navigate to a facility's details page, enter edit mode, and save their changes.
 
 ### Story
 **As an** authenticated user with the `industry_user`or `industry_user_admin` role, 
@@ -95,7 +95,7 @@ The "Facilities - Edit" feature allows external users to modify details of their
 ## Feature: Facilities - View - External
 
 ### Summary
-The "Facilities - View - External" feature allows industry users to view the facilities associated with an operation. Users can sort and search facilities, and access detailed information for each facility.
+The "Facilities - View - External" feature allows authenticated users to view the facilities associated with an operation. Users can sort and search facilities, and access detailed information for each facility.
 
 ### Story
 **As an** authenticated user with the `industry_user`or `industry_user_admin` role,    
@@ -110,7 +110,7 @@ The "Facilities - View - External" feature allows industry users to view the fac
 ## Feature: Operations - View - External
 
 ### Summary
-The "Operations - View - External" feature allows industry users to view the operations associated with an industry. Users can sort and search operations and access detailed information for each operation.
+The "Operations - View - External" feature allows authenticated users to view the operations associated with an industry. 
 
 ### Story
 **As an** authenticated user with the `industry_user` or `industry_user_admin` role,    
@@ -124,7 +124,7 @@ The "Operations - View - External" feature allows industry users to view the ope
 ## Feature: Operations - View - Internal
 
 ### Summary
-The "Operations - View - External" feature allows industry users to view the operations associated with an industry. Users can sort and search operations and access detailed information for each operation.
+The "Operations - View - Internal" feature allows authenticated users to view the operations associated with an industry.
 
 ### Story
 **As an** authenticated user with the `cas_admin` or `cas_analyst` role,    
@@ -135,10 +135,11 @@ The "Operations - View - External" feature allows industry users to view the ope
 - When clicking on the Operations tile from the dashboard, the user is directed to the [Internal Operations grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7861-688&t=K2rDFmdmWLK3cRx2-0)
 - The grid includes functionality for filtering and searching through the list.
 
+
 ## Feature: Operator - Select an Operator
 
 ### Summary
-The "Select an Operator" feature guides new users through the process of selecting an operator within the administration dashboard. This ensures that users have correctly identified their operator so they can request access or proceed with other manage operator-related tasks.
+The "Operator - Select an Operator" feature guides authenticated users through the process of selecting an operator within the administration dashboard. This ensures that users have correctly identified their operator so they can request access or proceed with other manage operator-related tasks.
 
 ### Story
 **As a** authenticated user with the `industry_user` without access to my operator,  
@@ -161,7 +162,7 @@ The "Select an Operator" feature guides new users through the process of selecti
 ## Feature: Operator - My Operator
 
 ### Summary
-The "My Operator" feature allows authenticated external users with the roles of `industry_user` or `industry_user_admin` to view and update their operator information. This includes the ability to edit existing details and provide new information as required during the registration process.
+The "Operator - My Operator" feature allows authenticated external users with the roles of `industry_user` or `industry_user_admin` to view and update their operator information. This includes the ability to edit existing details and provide new information as required during the registration process.
 
 ### Story
 **As an** authenticated user with the `industry_user` or `industry_user_admin` role,  

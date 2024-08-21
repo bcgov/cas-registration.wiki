@@ -1,3 +1,21 @@
+## Feature: Add Contact
+
+### Summary
+The "Add Contact" feature allows authenticated users with the `industry-user-admin` role to manage contacts for an operator. The feature includes adding new contacts, pre-populating information for existing BCIERS users, and confirming successful contact additions.
+
+### Story
+**As an** authenticated user with the `industry-user-admin` role,  
+**I want to** manage and add new contacts for my operator,  
+**So that** I can efficiently handle and update the contact information associated with my operations.
+
+
+### Expected Results
+- The user can add a new contact via the "Contacts" table.
+- Upon clicking "add a new contact," a form opens for entering the contact details.
+- If the operation representative is a BCIERS user, their information is pre-populated in the form.
+- After submitting the form, a confirmation message indicates that the contact has been successfully added.
+
+
 ## Feature: Select an Operator
 
 ### Summary

@@ -62,6 +62,24 @@ The "Contact - View" feature provides users with a contacts page that displays a
 - The grid includes functionality for filtering and searching through the list of contacts.
 ## Feature: Facilities - View - External
 
+
+## Feature: Facility - Add
+
+### Summary
+The "Facility - Add" feature enables external users to register new facilities by filling out the required information through a dedicated form.
+
+### Story
+**As an** authenticated user with the `industry-user`or `industry-user-admin` role,   
+**I want to** fill out and submit registration information for new facilities,  
+**So that** I can add new facilities to the system.
+
+### Expected Results
+- When on the facilities table, clicking the "Add Facility" button directs the user to the form for adding a new facility.
+- The form presented to the user will follow the design specifications as shown in the provided Figma links:
+  - [SFO Facility Form](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/OBPS-App-Designs?node-id=8471-1763&t=M2WIeqIxVnQwNDxr-4)
+  - [LFO Facility Form](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/OBPS-App-Designs?node-id=9731-1223&t=M2WIeqIxVnQwNDxr-4)
+
+## Feature: Facility - View - External
 ### Summary
 The "Facilities - View - External" feature allows industry users to view the facilities associated with an operation. Users can sort and search facilities, and access detailed information for each facility.
 

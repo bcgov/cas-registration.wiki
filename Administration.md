@@ -20,3 +20,27 @@ The "Select an Operator" feature guides new users through the process of selecti
 - **Requesting Access:**
   - The user can request access or admin rights.
   - Upon submitting the request, the user sees a confirmation message, verifying that the request has been processed.
+
+## My Operator Feature
+
+### Summary
+The "My Operator" feature allows authenticated external users with the roles of `industry-user` or `industry-user-admin` to view and update their operator information. This includes the ability to edit existing details and provide new information as required during the registration process.
+
+### Story
+**As an** authenticated user with the `industry-user` or `industry-user-admin` role,  
+**I want to** view and update my operator's information,  
+**So that** I can ensure that all operator details are accurate and complete.
+
+### Expected Results
+- **My Operator Page Access:**
+  - The user with approved access to operator is successfully navigated to the "My Operator" page upon clicking the "My Operator" tile.
+
+- **Editing Mode:**
+  - The user can enter editing mode by clicking the "Edit" button, enabling them to update operator details.
+
+- **Dynamic Form Fields:**
+  - Relevant form fields appear based on the user's selections:
+    - Partnership-related fields appear when a partnership type is selected.
+    - Parent company fields appear when the user indicates the operator has parent companies.
+    - The appropriate field for CRA Business Number or Tax ID Number appears based on the parent company's registration status.
+

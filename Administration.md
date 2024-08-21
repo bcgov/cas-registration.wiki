@@ -31,7 +31,7 @@ The "Edit Contact" feature allows authenticated users with the `industry-user-ad
 - After making changes, the user can submit the updated information.
 - A confirmation message is displayed, indicating that the contact has been successfully edited.
 
-## Feature: Contact - View
+## Feature: Contact - View - External
 
 ### Summary
 The "Contact - View" feature provides users with a contacts page that displays a filterable and searchable list of contacts. This allows users to efficiently locate and manage contact information.
@@ -43,9 +43,23 @@ The "Contact - View" feature provides users with a contacts page that displays a
 
 ### Expected Results
 - After clicking on the contacts tile, the user is directed to the contacts page.
-- On the contacts page, the user can see a grid of contacts.
+- On the contacts page, the user can see a grid of contacts with columns: `First Name; Last Name; Business Email Address; Job Title; Actions`
 - The grid includes functionality for filtering and searching through the list of contacts.
 
+## Feature: Contact - View - Internal
+
+### Summary
+The "Contact - View" feature provides users with a contacts page that displays a filterable and searchable list of contacts. This allows users to efficiently locate and manage contact information.
+
+### Story
+**As a** authenticated user with the `cas_admin` or `cas_analyst` role,  
+**I want to** view a contacts page with a filterable and searchable list of contacts,  
+**So that** I can easily find and manage contact information.
+
+### Expected Results
+- After clicking on the contacts tile, the user is directed to the contacts page.
+- On the contacts page, the user can see a grid of contacts with columns: `First Name; Last Name; Business Email Address; Operator Legal Name; Actions`
+- The grid includes functionality for filtering and searching through the list of contacts.
 
 ## Feature: Operator - Select an Operator
 

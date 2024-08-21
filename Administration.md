@@ -1,7 +1,7 @@
-## Feature: Contact - Add
+## Feature: Contacts - Add
 
 ### Summary
-The "Add Contact" feature allows authenticated users with the `industry-user-admin` role to manage contacts for an operator. The feature includes adding new contacts, pre-populating information for existing BCIERS users, and confirming successful contact additions.
+The "Contacts - Add" feature allows authenticated users with the `industry-user-admin` role to manage contacts for an operator. The feature includes adding new contacts, pre-populating information for existing BCIERS users, and confirming successful contact additions.
 
 ### Story
 **As an** authenticated user with the `industry-user-admin` role,  
@@ -15,10 +15,10 @@ The "Add Contact" feature allows authenticated users with the `industry-user-adm
 - If the operation representative is a BCIERS user, their information is pre-populated in the form.
 - After submitting the form, a confirmation message indicates that the contact has been successfully added.
 
-## Feature: Contact - Edit
+## Feature: Contacts - Edit
 
 ### Summary
-The "Edit Contact" feature allows authenticated users with the `industry-user-admin` role to edit existing contact information associated with their operator. This feature includes navigating to a contact's details page, switching to editing mode, and confirming successful updates.
+The "Contacts - Edit" feature allows authenticated users with the `industry-user-admin` role to edit existing contact information associated with their operator. This feature includes navigating to a contact's details page, switching to editing mode, and confirming successful updates.
 
 ### Story
 **As an** authenticated user with the `industry-user-admin` role,  
@@ -61,10 +61,10 @@ The "Contact - View" feature provides users with a contacts page that displays a
 - On the contacts page, the user can see a grid of contacts with columns: `First Name; Last Name; Business Email Address; Operator Legal Name; Actions`
 - The grid includes functionality for filtering and searching through the list of contacts.
 
-## Feature: Facility - Add
+## Feature: Facilities - Add
 
 ### Summary
-The "Facility - Add" feature enables external users to register new facilities by filling out the required information through a dedicated form.
+The "Facilities - Add" feature enables external users to register new facilities by filling out the required information through a dedicated form.
 
 ### Story
 **As an** authenticated user with the `industry-user`or `industry-user-admin` role,   
@@ -77,10 +77,10 @@ The "Facility - Add" feature enables external users to register new facilities b
   - [SFO Facility Form](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/OBPS-App-Designs?node-id=8471-1763&t=M2WIeqIxVnQwNDxr-4)
   - [LFO Facility Form](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/OBPS-App-Designs?node-id=9731-1223&t=M2WIeqIxVnQwNDxr-4)
 
-## Feature: Facility - Edit
+## Feature: Facilities - Edit
 
 ### Summary
-The "Facility - Edit" feature allows external users to modify details of their facilities. Users can navigate to a facility's details page, enter edit mode, and save their changes.
+The "FFacilities - Edit" feature allows external users to modify details of their facilities. Users can navigate to a facility's details page, enter edit mode, and save their changes.
 
 ### Story
 **As an** authenticated user with the `industry-user`or `industry-user-admin` role, 

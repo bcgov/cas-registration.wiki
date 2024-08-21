@@ -1,0 +1,22 @@
+## Select an Operator Feature
+
+### Summary
+The "Select an Operator" feature guides new users through the process of selecting an operator within the administration dashboard. This ensures that users have correctly identified their operator so they can request access or proceed with other manage operator-related tasks.
+
+### Story
+**As a** user without access to my operator,  
+**I want** to select my operator,  
+**So that** I can proceed with requesting access or admin rights to manage operator-related tasks.
+
+### Expected Results
+  
+- **Selecting an Operator Link:**
+  - The user is successfully redirected to the operator selection page and can choose an operator from the dropdown.
+
+- **Confirmation Process:**
+  - The user receives a prompt to confirm their selected operator.
+  - If the operator is confirmed, the user is redirected to the access request page.
+
+- **Requesting Access:**
+  - The user can request access or admin rights.
+  - Upon submitting the request, the user sees a confirmation message, verifying that the request has been processed.

@@ -77,7 +77,24 @@ The "Facility - Add" feature enables external users to register new facilities b
   - [SFO Facility Form](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/OBPS-App-Designs?node-id=8471-1763&t=M2WIeqIxVnQwNDxr-4)
   - [LFO Facility Form](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/OBPS-App-Designs?node-id=9731-1223&t=M2WIeqIxVnQwNDxr-4)
 
+## Feature: Facility - Edit
+
+### Summary
+The "Facility - Edit" feature allows external users to modify details of their facilities. Users can navigate to a facility's details page, enter edit mode, and save their changes.
+
+### Story
+**As an** authenticated user with the `industry-user`or `industry-user-admin` role, 
+**I want to** edit the details of my facility,  
+**So that** I can update facility information as needed.
+
+### Expected Results
+- When on the facilities page, users can click "View Details" for each facility row to navigate to the facility's details page.
+- On the facility details page, clicking "Edit" will enable editing mode, making fields editable.
+- After making changes in editing mode, clicking "Submit" will save the changes and display a confirmation message that the edits have been successfully made.
+
+
 ## Feature: Facilities - View - External
+
 ### Summary
 The "Facilities - View - External" feature allows industry users to view the facilities associated with an operation. Users can sort and search facilities, and access detailed information for each facility.
 

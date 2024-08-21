@@ -43,7 +43,7 @@ The "Contacts - View - External" feature provides users with a contacts page tha
 
 ### Expected Results
 - After clicking on the contacts tile, the user is directed to the [External Contacts grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7763-4553&t=BzpzehtiXCvsBSWE-4)
-- The grid includes functionality for filtering and searching through the list of contacts.
+- The grid includes functionality for filtering and searching through the list.
 
 ## Feature: Contacts - View - Internal
 
@@ -58,7 +58,7 @@ The "Contact - View - Internal" feature provides users with a contacts page that
 ### Expected Results
 - After clicking on the contacts tile, the user is directed to the 
 [Internal Contacts grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7854-90&t=BzpzehtiXCvsBSWE-4).
-- The grid includes functionality for filtering and searching through the list of contacts.
+- The grid includes functionality for filtering and searching through the list.
 
 ## Feature: Facilities - Add
 
@@ -71,7 +71,7 @@ The "Facilities - Add" feature enables external users to register new facilities
 **So that** I can add new facilities to the system.
 
 ### Expected Results
-- When on the facilities table, clicking the "Add Facility" button directs the user to the form for adding a new facility.
+- When on the facilities grid, clicking the "Add Facility" button directs the user to the form for adding a new facility.
 - The form presented to the user will follow the design specifications as shown in the provided Figma links:
   - [SFO Facility Form](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/OBPS-App-Designs?node-id=8471-1763&t=M2WIeqIxVnQwNDxr-4)
   - [LFO Facility Form](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/OBPS-App-Designs?node-id=9731-1223&t=M2WIeqIxVnQwNDxr-4)
@@ -79,7 +79,7 @@ The "Facilities - Add" feature enables external users to register new facilities
 ## Feature: Facilities - Edit
 
 ### Summary
-The "FFacilities - Edit" feature allows external users to modify details of their facilities. Users can navigate to a facility's details page, enter edit mode, and save their changes.
+The "Facilities - Edit" feature allows external users to modify details of their facilities. Users can navigate to a facility's details page, enter edit mode, and save their changes.
 
 ### Story
 **As an** authenticated user with the `industry-user`or `industry-user-admin` role, 
@@ -87,7 +87,7 @@ The "FFacilities - Edit" feature allows external users to modify details of thei
 **So that** I can update facility information as needed.
 
 ### Expected Results
-- When on the facilities page, users can click "View Details" for each facility row to navigate to the facility's details page.
+- When on the facility page, users can click "View Details" for each facility row to navigate to the facility's details page.
 - On the facility details page, clicking "Edit" will enable editing mode, making fields editable.
 - After making changes in editing mode, clicking "Submit" will save the changes and display a confirmation message that the edits have been successfully made.
 
@@ -103,9 +103,9 @@ The "Facilities - View - External" feature allows industry users to view the fac
 **So that** I can access detailed information about each facility and manage them effectively.
 
 ### Expected Results
-- When clicking on the Facilities link from the operation grid, the user is directed to the Facilities page.
-- On the Facilities page, the user sees a grid of facilities as per the design, with options to sort and search by columns.
-- When clicking on the "View Details" link for a facility, the user is redirected to the Facility Information page for that specific facility, as shown in the prototype.
+- When clicking on the Facilities link from the operation grid, the user is directed to the Facilities [grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-186&t=gPlMCffm6dxODiyZ-0)
+- The grid includes functionality for filtering and searching through the list.
+
 
 ## Feature: Operations - View - External
 
@@ -118,8 +118,8 @@ The "Operations - View - External" feature allows industry users to view the ope
 **So that** I can access detailed information about each operation and manage them effectively.
 
 ### Expected Results
-- When clicking on the Operations tile from the dashboard, the user is directed to the Operations page.
-- On the Operations page, the user sees a grid of operations as per the design, with options to sort and search by columns.
+- When clicking on the Operations tile from the dashboard, the user is directed to the [Operations grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7861-688&t=CVbIoidgkkfqc1l0-0)
+- The grid includes functionality for filtering and searching through the list.
 
 
 ## Feature: Operator - Select an Operator

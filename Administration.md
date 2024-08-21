@@ -1,4 +1,4 @@
-## Select an Operator Feature
+## Feature: Select an Operator
 
 ### Summary
 The "Select an Operator" feature guides new users through the process of selecting an operator within the administration dashboard. This ensures that users have correctly identified their operator so they can request access or proceed with other manage operator-related tasks.
@@ -21,7 +21,7 @@ The "Select an Operator" feature guides new users through the process of selecti
   - The user can request access or admin rights.
   - Upon submitting the request, the user sees a confirmation message, verifying that the request has been processed.
 
-## My Operator Feature
+## Feature: My Operator
 
 ### Summary
 The "My Operator" feature allows authenticated external users with the roles of `industry-user` or `industry-user-admin` to view and update their operator information. This includes the ability to edit existing details and provide new information as required during the registration process.

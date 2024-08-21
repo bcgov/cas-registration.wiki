@@ -103,7 +103,7 @@ The "Facilities - View - External" feature allows industry users to view the fac
 **So that** I can access detailed information about each facility and manage them effectively.
 
 ### Expected Results
-- When clicking on the Facilities link from the operation grid, the user is directed to the Facilities [grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-186&t=gPlMCffm6dxODiyZ-0)
+- When clicking on the Facilities link from the operation grid, the user is directed to the [External Facilities grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-186&t=gPlMCffm6dxODiyZ-0)
 - The grid includes functionality for filtering and searching through the list.
 
 
@@ -118,7 +118,7 @@ The "Operations - View - External" feature allows industry users to view the ope
 **So that** I can access detailed information about each operation and manage them effectively.
 
 ### Expected Results
-- When clicking on the Operations tile from the dashboard, the user is directed to the [Operations grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7861-688&t=CVbIoidgkkfqc1l0-0)
+- When clicking on the Operations tile from the dashboard, the user is directed to the [External Operations grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7861-688&t=CVbIoidgkkfqc1l0-0)
 - The grid includes functionality for filtering and searching through the list.
 
 

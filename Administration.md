@@ -15,7 +15,7 @@ The "Add Contact" feature allows authenticated users with the `industry-user-adm
 - If the operation representative is a BCIERS user, their information is pre-populated in the form.
 - After submitting the form, a confirmation message indicates that the contact has been successfully added.
 
-## Feature: Contact Edit
+## Feature: Contact - Edit
 
 ### Summary
 The "Edit Contact" feature allows authenticated users with the `industry-user-admin` role to edit existing contact information associated with their operator. This feature includes navigating to a contact's details page, switching to editing mode, and confirming successful updates.

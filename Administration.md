@@ -60,6 +60,20 @@ The "Contact - View" feature provides users with a contacts page that displays a
 - After clicking on the contacts tile, the user is directed to the contacts page.
 - On the contacts page, the user can see a grid of contacts with columns: `First Name; Last Name; Business Email Address; Operator Legal Name; Actions`
 - The grid includes functionality for filtering and searching through the list of contacts.
+## Feature: Facilities - View - External
+
+### Summary
+The "Facilities - View - External" feature allows industry users to view the facilities associated with an operation. Users can sort and search facilities, and access detailed information for each facility.
+
+### Story
+**As an** authenticated user with the `industry-user`or `industry-user-admin` role,    
+**I want to** view the facilities of an operation,  
+**So that** I can access detailed information about each facility and manage them effectively.
+
+### Expected Results
+- When clicking on the Facilities tile from the Operation Details page, the user is directed to the Facilities page.
+- On the Facilities page, the user sees a grid of facilities as per the design, with options to sort and search by columns.
+- When clicking on the "View Details" link for a facility, the user is redirected to the Facility Information page for that specific facility, as shown in the prototype.
 
 ## Feature: Operator - Select an Operator
 
@@ -67,7 +81,7 @@ The "Contact - View" feature provides users with a contacts page that displays a
 The "Select an Operator" feature guides new users through the process of selecting an operator within the administration dashboard. This ensures that users have correctly identified their operator so they can request access or proceed with other manage operator-related tasks.
 
 ### Story
-**As a** user without access to my operator,  
+**As a** authenticated user with the `industry-user` without access to my operator,  
 **I want** to select my operator,  
 **So that** I can proceed with requesting access or admin rights to manage operator-related tasks.
 
@@ -84,7 +98,7 @@ The "Select an Operator" feature guides new users through the process of selecti
   - The user can request access or admin rights.
   - Upon submitting the request, the user sees a confirmation message, verifying that the request has been processed.
 
-## Feature: Operator - My Opertor
+## Feature: Operator - My Operator
 
 ### Summary
 The "My Operator" feature allows authenticated external users with the roles of `industry-user` or `industry-user-admin` to view and update their operator information. This includes the ability to edit existing details and provide new information as required during the registration process.

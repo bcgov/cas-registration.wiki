@@ -31,7 +31,7 @@ The "Edit Contact" feature allows authenticated users with the `industry-user-ad
 - After making changes, the user can submit the updated information.
 - A confirmation message is displayed, indicating that the contact has been successfully edited.
 
-## Feature: Contact - View - External
+## Feature: Contacts - View - External
 
 ### Summary
 The "Contact - View" feature provides users with a contacts page that displays a filterable and searchable list of contacts. This allows users to efficiently locate and manage contact information.
@@ -46,7 +46,7 @@ The "Contact - View" feature provides users with a contacts page that displays a
 - On the contacts page, the user can see a grid of contacts with columns: `First Name; Last Name; Business Email Address; Job Title; Actions`
 - The grid includes functionality for filtering and searching through the list of contacts.
 
-## Feature: Contact - View - Internal
+## Feature: Contacts - View - Internal
 
 ### Summary
 The "Contact - View" feature provides users with a contacts page that displays a filterable and searchable list of contacts. This allows users to efficiently locate and manage contact information.
@@ -60,8 +60,6 @@ The "Contact - View" feature provides users with a contacts page that displays a
 - After clicking on the contacts tile, the user is directed to the contacts page.
 - On the contacts page, the user can see a grid of contacts with columns: `First Name; Last Name; Business Email Address; Operator Legal Name; Actions`
 - The grid includes functionality for filtering and searching through the list of contacts.
-## Feature: Facilities - View - External
-
 
 ## Feature: Facility - Add
 
@@ -79,7 +77,7 @@ The "Facility - Add" feature enables external users to register new facilities b
   - [SFO Facility Form](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/OBPS-App-Designs?node-id=8471-1763&t=M2WIeqIxVnQwNDxr-4)
   - [LFO Facility Form](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/OBPS-App-Designs?node-id=9731-1223&t=M2WIeqIxVnQwNDxr-4)
 
-## Feature: Facility - View - External
+## Feature: Facilities - View - External
 ### Summary
 The "Facilities - View - External" feature allows industry users to view the facilities associated with an operation. Users can sort and search facilities, and access detailed information for each facility.
 

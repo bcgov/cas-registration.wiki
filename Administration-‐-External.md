@@ -123,10 +123,12 @@ The "Facilities - Facility - Add" feature allows authenticated users to add new 
 ### Summary
 The "Facilities - Facility - Edit" feature allows authenticated users to edit existing facility information.
 
+
 ### Story
-**As an** authorized user with the `industry_user` or `industry_user_admin` role,  
-**I want to** edit the details s of an existing facility, 
+**As an** authorized user with the `industry_user_admin` role,  
+**I want to** edit the details of an existing facility,  
 **So that**I can update the information as needed.
+
 
 ### Expected Results
 - Users can view a facility via the [Facilities grid](https://github.com/bcgov/cas-registration/wiki/Administration-%E2%80%90-External#feature-facilities---view)

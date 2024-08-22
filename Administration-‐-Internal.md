@@ -1,7 +1,7 @@
 ## Feature: Contacts - View
 
 ### Summary
-The "Contacts - View" feature provides authenticated users with a contacts grid to efficiently locate information.
+The "Contacts - View" feature allows authenticated users to efficiently locate contact information.
 ### Story
 **As an** authenticated user with the `cas_admin` or `cas_analyst` role,  
 **I want to** view a contacts grid with a filterable and searchable list of contacts,  
@@ -16,7 +16,7 @@ The "Contacts - View" feature provides authenticated users with a contacts grid 
 ## Feature: Contacts - Contact - View
 
 ### Summary
-The "Contacts - Contact - View" feature allows authenticated users to view existing contact information. 
+The "Contacts - Contact - View" feature allows authenticated users to view existing contact information.
 
 ### Story
 **As an** authorized user with the `cas_admin` or `cas_analyst` role,  
@@ -31,7 +31,7 @@ The "Contacts - Contact - View" feature allows authenticated users to view exist
 ## Feature: Facilities - View
 
 ### Summary
-The "Facilities - View" feature allows authenticated users to efficiently locate information.
+The "Facilities - View" feature allows authenticated users to efficiently locate facilities information.
 
 ### Story
 **As an** authorized user with the `cas_admin` or `cas_analyst` role, 
@@ -49,7 +49,7 @@ The "Facilities - View" feature allows authenticated users to efficiently locate
 ## Feature: Facilities - Facility - View
 
 ### Summary
-The "Facilities - Facility - View" feature allows industry users to view detailed information about a specific facility.
+The "Facilities - Facility - View" feature allows authenticated users to view existing facility information.
 
 ### Story
 **As an** authorized user with the `cas_admin` or `cas_analyst` role, 
@@ -57,28 +57,30 @@ The "Facilities - Facility - View" feature allows industry users to view detaile
 **So that** I can review the information.
 
 ### Expected Results
-- Users can view a facility via the [Facilities grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-facilities---view---external).
+- Users can view a facility via the [Facilities grid](https://github.com/bcgov/cas-registration/wiki/Administration-%E2%80%90-Internal#feature-facilities---view).
 - Clicking "View Details" directs to the form in read-mode.
-- Form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-494&t=i4vDacOUQzX8ejvl-4)
+- Form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=15807-3080&t=FRWAUiQGJNs5Bkx8-4)
 
 ## Feature: Operations - View
+
 ### Summary
-The "Operations - View - Internal" feature allows authenticated users to view the operations associated with an industry.
+The "Operations - View" feature allows authenticated users to efficiently locate operation information.
 
 ### Story
 **As an** authorized user with the `cas_admin` or `cas_analyst` role,  
 **I want to** view the operations,  
-**So that** I can access detailed information about each operation.
+**So that** I can review the information.
 
 ### Expected Results
-- Clicking on the "Operations" dashboard tile directs to the [Internal Operations grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7861-688&t=K2rDFmdmWLK3cRx2-0).
+- Clicking on the "Operations" dashboard tile directs to the operations grid
+- The grid displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7861-688&t=K2rDFmdmWLK3cRx2-0).
 - The grid includes functionality for filtering and searching through the list.
 - The grid has action columns: "View Facilities" and "View Operation Information."
 
 ## Feature: Operations - Operation - View
 
 ### Summary
-The "Operations - Operation - View" feature allows industry users to view detailed information about a specific operation by clicking on the "View Details" link from the Operations grid.
+The "Operations - Operation - View" eature allows authenticated users to view existing operation information.
 
 ### Story
 **As an** authorized user with the `industry_user` or `industry_user_admin` role,  

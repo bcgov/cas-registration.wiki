@@ -14,6 +14,23 @@ The "Contacts - View" feature provides authenticated users with a contacts grid 
 - The grid includes functionality for filtering and searching through the list.
 - The grid has actions: "Add Contact"; "View Details"
 
+
+## Feature: Contacts - Contact - View
+
+### Summary
+The "Contacts - Contact - View" feature allows authenticated users to view existing contact information. 
+
+### Story
+**As an** authorized user with the `industry_user` or `industry_user_admin` role,  
+**I want to** view the details of an existing contact,  
+**So that** I can review the information.
+
+### Expected Results
+- Users can view a contact via the [Contacts grid](https://github.com/bcgov/cas-registration/wiki/Administration-%E2%80%90-External#feature-contacts---view).
+- Clicking "View Details" directs to the form in read-mode.
+- The form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-6&t=i4vDacOUQzX8ejvl-4).
+
+
 ## Feature: Contacts - Contact - Add
 
 ### Summary
@@ -31,21 +48,6 @@ The "Contacts - Contact - Add" feature allows authenticated users to add new con
 - If the contact is a BCIERS user, their information is pre-populated in the form.
 - Clicking "Submit" confirmation message indicates that the contact has been successfully added.
 
-
-## Feature: Contacts - Contact - View
-
-### Summary
-The "Contacts - Contact - View" feature allows authenticated users to view existing contact information. 
-
-### Story
-**As an** authorized user with the `industry_user` or `industry_user_admin` role,  
-**I want to** view the details of an existing contact,  
-**So that** I can review the information.
-
-### Expected Results
-- Users can view a contact via the [Contacts grid](https://github.com/bcgov/cas-registration/wiki/Administration-%E2%80%90-External#feature-contacts---view).
-- Clicking "View Details" directs to the form in read-mode.
-- The form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-6&t=i4vDacOUQzX8ejvl-4).
 
 ## Feature: Contacts - Contact - Edit
 
@@ -82,23 +84,6 @@ The "Facilities - View" feature allows authenticated users to to efficiently loc
 - The grid has actions: "Add Facility"; "View Details"
 
 
-## Feature: Facilities - Facility - Add
-
-### Summary
-The "Facilities - Facility - Add" feature allows authenticated users to add new facilities.
-
-### Story
-**As an** authorized user with the `industry_user` or `industry_user_admin` role,  
-**I want to** fill out and submit registration information for new facilities,  
-**So that** I can add new facilities to the system.
-
-### Expected Results
-- Users can add a facility via the [Facilities grid](https://github.com/bcgov/cas-registration/wiki/Administration-%E2%80%90-External#feature-facilities---view).
-- Clicking "Add Facility" directs to the form in edit-mode for entering data.
-- The form displays as designed:
-  - [SFO Facility Form](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/OBPS-App-Designs?node-id=8471-1763&t=M2WIeqIxVnQwNDxr-4)
-  - [LFO Facility Form](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/OBPS-App-Designs?node-id=9731-1223&t=M2WIeqIxVnQwNDxr-4)
-
 
 ## Feature: Facilities - Facility - View
 
@@ -115,6 +100,24 @@ The "Facilities - Facility - View" feature allows authenticated users to view ex
 - Clicking "View Details" directs to the form in read-mode.
 - Form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-494&t=i4vDacOUQzX8ejvl-4)
 
+
+
+## Feature: Facilities - Facility - Add
+
+### Summary
+The "Facilities - Facility - Add" feature allows authenticated users to add new facilities.
+
+### Story
+**As an** authorized user with the `industry_user` or `industry_user_admin` role,  
+**I want to** fill out and submit registration information for new facilities,  
+**So that** I can add new facilities to the system.
+
+### Expected Results
+- Users can add a facility via the [Facilities grid](https://github.com/bcgov/cas-registration/wiki/Administration-%E2%80%90-External#feature-facilities---view).
+- Clicking "Add Facility" directs to the form in edit-mode for entering data.
+- The form displays as designed:
+  - [SFO Facility Form](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/OBPS-App-Designs?node-id=8471-1763&t=M2WIeqIxVnQwNDxr-4)
+  - [LFO Facility Form](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/OBPS-App-Designs?node-id=9731-1223&t=M2WIeqIxVnQwNDxr-4)
 
 ## Feature: Facilities - Facility - Edit
 

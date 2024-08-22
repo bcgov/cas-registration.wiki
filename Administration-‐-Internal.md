@@ -13,10 +13,10 @@ The "Contacts - View" feature provides authenticated users with a contacts grid 
 - The grid includes functionality for filtering and searching through the list.
 - The grid has actions: "View Details"
 
-## Feature: Contacts - View
+## Feature: Contacts - Contact - View
 
 ### Summary
-The "Contacts - View" feature allows authenticated users to view existing contact information. 
+The "Contacts - Contact - View" feature allows authenticated users to view existing contact information. 
 
 ### Story
 **As an** authorized user with the `cas_admin` or `cas_analyst` role,  
@@ -39,8 +39,8 @@ The "Facilities - View" feature allows authenticated users to efficiently locate
 **So that** I can review the information.
 
 ### Expected Results
-- Users can view facilities via the [Operations grid](https://github.com/bcgov/cas-registration/wiki/Administration-%E2%80%90-Internal#feature-operations---view)
-- Clicking "View Facilities" directs to the facilities grid
+- Users can view facilities via the [Operations grid](https://github.com/bcgov/cas-registration/wiki/Administration-%E2%80%90-Internal#feature-operations---view).
+- Clicking "View Facilities" directs to the facilities grid.
 - The grid displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-186&t=gPlMCffm6dxODiyZ-0).
 - The grid includes functionality for filtering and searching through the list.
 - The grid has actions: "View Details"
@@ -52,12 +52,12 @@ The "Facilities - View" feature allows authenticated users to efficiently locate
 The "Facilities - Facility - View" feature allows industry users to view detailed information about a specific facility.
 
 ### Story
-**As an** authorized user with the `industry_user` or `industry_user_admin` role,  
-**I want to** view detailed information about a specific facility,  
-**So that** I can review the facility information.
+**As an** authorized user with the `cas_admin` or `cas_analyst` role, 
+**I want to** view detailed information about an existing facility,  
+**So that** I can review the information.
 
 ### Expected Results
-- Users can view a facility via the [External Facilities grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-facilities---view---external).
+- Users can view a facility via the [Facilities grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-facilities---view---external).
 - Clicking "View Details" directs to the form in read-mode.
 - Form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-494&t=i4vDacOUQzX8ejvl-4)
 

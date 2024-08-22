@@ -18,7 +18,7 @@ The "Contacts - View" feature allows authenticated users to efficiently locate a
 ## Feature: Contacts - Contact - View
 
 ### Summary
-The "Contacts - Contact - View" feature allows authenticated users to view existing contact information. 
+The "Contacts - Contact - View" feature allows authenticated users to view information for a specific contact.
 
 ### Story
 **As an** authorized user with the `industry_user` or `industry_user_admin` role,  
@@ -88,7 +88,7 @@ The "Facilities - View" feature allows authenticated users to to efficiently loc
 ## Feature: Facilities - Facility - View
 
 ### Summary
-The "Facilities - Facility - View" feature allows authenticated users to view existing facility information. 
+The "Facilities - Facility - View" feature allows authenticated users to view information for a specific facility.
 
 ### Story
 **As an** authorized user with the `industry_user` or `industry_user_admin` role,  
@@ -155,7 +155,7 @@ The "Operations - View" feature allows authenticated users to to efficiently loc
 ## Feature: Operations - Operation - View
 
 ### Summary
-The "Operations - Operation - View" feature allows authenticated users to view existing operation information. 
+The "Operations - Operation - View" feature allows authenticated users to view information for a specific operation.
 
 ### Story
 **As an** authorized user with the `industry_user` or `industry_user_admin` role,  

@@ -83,11 +83,11 @@ The "Operations - View" feature allows authenticated users to efficiently locate
 The "Operations - Operation - View" feature allows authenticated users to view information for a specific operation.
 
 ### Story
-**As an** authorized user with the `industry_user` or `industry_user_admin` role,  
+**As an** authorized user with the `cas_admin` or `cas_analyst` role,  
 **I want to** view detailed information about a specific operation,  
 **So that** I can review operation information.
 
 ### Expected Results
-- Users can view an operation via the [External Operations grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-operations---view---external)
+- Users can view an operation via the [Operations grid](https://github.com/bcgov/cas-registration/wiki/Administration-%E2%80%90-Internal/_edit#feature-operations---view)
 - Clicking "View Details" directs to the form in read-mode.
 - Form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7763-4336&t=i4vDacOUQzX8ejvl-4)

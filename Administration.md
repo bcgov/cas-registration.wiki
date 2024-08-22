@@ -103,8 +103,23 @@ The "Facilities - View - External" feature allows authenticated users to view th
 **So that** I can access detailed information about each facility and manage them effectively.
 
 ### Expected Results
-- When clicking on the Facilities link from the operation grid, the user is directed to the [External Facilities grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-186&t=gPlMCffm6dxODiyZ-0)
+- When clicking on the Facilities link from the [Operations grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-operations---view---external), the user is directed to the [External Facilities grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-186&t=gPlMCffm6dxODiyZ-0)
 - The grid includes functionality for filtering and searching through the list.
+
+## Feature: Facilities - Facility - Details
+
+### Summary
+The "Facilities - Facility - Details" feature allows industry users to view detailed information about a specific facility by clicking on the "View Details" link from the Facilities grid.
+
+### Story
+**As an** authenticated industry user,    
+**I want to** view detailed information about a specific facility,  
+**So that** I can review and manage the facility's information.
+
+### Expected Results
+- When the user clicks on the "View Details" link of a facility in the Facilities grid:
+  - The user is redirected to the Facility Information page.
+  - The Facility Information page displays detailed information about the selected facility as per the design specifications.
 
 
 ## Feature: Operations - View - External

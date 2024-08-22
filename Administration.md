@@ -120,7 +120,7 @@ The "Facilities - Facility - View" feature allows industry users to view detaile
 
 ### Story
 **As an** authorized user with the `industry_user` or `industry_user_admin` role, 
-**I want to** view detailed information about a specific facility,  
+**I want to** view detailed information about a specific facility,
 **So that** I can review the facility information.
 
 ### Expected Results

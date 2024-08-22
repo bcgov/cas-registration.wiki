@@ -69,7 +69,7 @@ The "Contacts - Contact - Edit" feature allows authenticated users to edit exist
 ## Feature: Facilities - View
 
 ### Summary
-The "Facilities - View" feature allows authenticated users to to efficiently locate and manage facility information.
+The "Facilities - View" feature allows authenticated users to efficiently locate and manage facility information.
 
 ### Story
 **As an** authorized user with the `industry_user` or `industry_user_admin` role,  
@@ -139,7 +139,7 @@ The "Facilities - Facility - Edit" feature allows authenticated users to edit ex
 ## Feature: Operations - View
 
 ### Summary
-The "Operations - View" feature allows authenticated users to to efficiently locate and manage operation information.
+The "Operations - View" feature allows authenticated users to efficiently locate and manage operation information.
 
 ### Story
 **As an** authorized user with the `industry_user` or `industry_user_admin` role,  

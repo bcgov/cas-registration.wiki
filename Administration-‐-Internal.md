@@ -5,7 +5,7 @@ The "Contacts - View" feature allows authenticated users to efficiently locate c
 
 ### Story
 **As an** authenticated user with the `cas_admin` or `cas_analyst` role,  
-**I want to** view a contacts grid with a filterable and searchable list of contacts,  
+**I want to** view a grid with a filterable and searchable list of contacts,  
 **So that** I can easily find contacts.
 
 ### Expected Results
@@ -70,9 +70,9 @@ The "Facilities - Facility - View" feature allows authenticated users to view in
 The "Operations - View" feature allows authenticated users to efficiently locate operation information.
 
 ### Story
-**As an** authorized user with the `cas_admin` or `cas_analyst` role,  
-**I want to** view the operations,  
-**So that** I can review the information.
+**As an** authenticated user with the `cas_admin` or `cas_analyst` role,  
+**I want to** view a grid with a filterable and searchable list of operations,  
+**So that** I can easily find operations.
 
 ### Expected Results
 - Clicking on the "Operations" dashboard tile directs to the operations grid

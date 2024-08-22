@@ -40,10 +40,10 @@ The "Contacts - Add" feature allows authenticated users to manage contacts for t
 
 ### Expected Results
 - Users can add a new contact via the [External Contacts grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-contacts---view---external).
-- Clicking "Add Contact" directs to the form in edit-mode for entering data.
+- Clicking "Add Contact" directs to the form in edit-mode.
 - The form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7763-4690&t=i4vDacOUQzX8ejvl-4).
 - If the contact is a BCIERS user, their information is pre-populated in the form.
-- After submitting the form, a confirmation message indicates that the contact has been successfully added.
+- Clicking "Submit" confirmation message indicates that the contact has been successfully added.
 
 
 ## Feature: Contacts - View
@@ -72,11 +72,10 @@ The "Contacts - Edit" feature allows authenticated users to edit existing contac
 **So that** I can keep the contact information up-to-date.
 
 ### Expected Results
-- Users can view a contact via the [External Contacts grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-contacts---view---external).
+- Users can edit a contact via the [External Contacts grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-contacts---view---external).
 - Clicking "View Details" directs to the form in read-mode.
-- Clicking "Edit" makes the form fields editable.
-- After making changes, users can submit the updated information.
-- A confirmation message is displayed, indicating that the contact has been successfully edited.
+- Clicking "Edit" enables editing mode.
+- Clicking "Submit" saves the changes and displays a confirmation message that the edits have been successful.
 
 ## Feature: Facilities - View - External
 
@@ -142,8 +141,8 @@ The "Facilities - Edit" feature allows authenticated users to modify details of 
 ### Expected Results
 - Users can view a facility via the [External Facilities grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-facilities---view---external).
 - Clicking "View Details" directs to the form in read-mode.
-- Clicking "Edit" enables editing mode, making fields editable.
-- Clicking "Submit" saves the changes and displays a confirmation message that the edits have been successfully made.
+- Clicking "Edit" enables editing mode.
+- Clicking "Submit" saves the changes and displays a confirmation message that the edits have been successful.
 
 ## Feature: Operations - View - External
 

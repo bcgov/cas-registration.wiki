@@ -83,7 +83,7 @@ The "Facilities - Edit" feature allows authenticated users to modify details of 
 
 ### Story
 **As an** authorized user with the `industry_user`or `industry_user_admin` role, 
-**I want to** edit the details of my facility,  
+**I want to** edit the details of my facility,
 **So that** I can update facility information as needed.
 
 ### Expected Results

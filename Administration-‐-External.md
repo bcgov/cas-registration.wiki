@@ -57,7 +57,7 @@ The "Contacts - Contact - Edit" feature allows authenticated users to edit exist
 ### Story
 **As an** authorized user with the `industry_user_admin` role,  
 **I want to** edit the details of an existing contact,  
-**So that**I can update the information as needed.
+**So that** I can update the information as needed.
 
 ### Expected Results
 - Users can edit a contact via the [Contacts grid](https://github.com/bcgov/cas-registration/wiki/Administration-%E2%80%90-External#feature-contacts---view).
@@ -100,7 +100,6 @@ The "Facilities - Facility - View" feature allows authenticated users to view in
 - Form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-494&t=i4vDacOUQzX8ejvl-4)
 
 
-
 ## Feature: Facilities - Facility - Add
 
 ### Summary
@@ -125,9 +124,9 @@ The "Facilities - Facility - Edit" feature allows authenticated users to edit ex
 
 
 ### Story
-**As an** authorized user with the `industry_user_admin` role,  
+**As an** authorized user with the `industry_user` or `industry_user_admin` role,  
 **I want to** edit the details of an existing facility,  
-**So that**I can update the information as needed.
+**So that** I can update the information as needed.
 
 
 ### Expected Results

@@ -1,15 +1,15 @@
 ## Feature: Contacts - View
 
 ### Summary
-The "Contacts - View - Internal" feature provides authenticated users with a contacts grid to efficiently locate contact information.
-
+The "Contacts - View" feature provides authenticated users with a contacts grid to efficiently locate information.
 ### Story
 **As an** authenticated user with the `cas_admin` or `cas_analyst` role,  
 **I want to** view a contacts grid with a filterable and searchable list of contacts,  
 **So that** I can easily find contact information.
 
 ### Expected Results
-- Clicking "Contacts" dashboard tile directs to the [Internal Contacts grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7854-90&t=BzpzehtiXCvsBSWE-4).
+- Clicking "Contacts" dashboard tile directs to the contacts grid
+- The grid displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7854-90&t=BzpzehtiXCvsBSWE-4).
 - The grid includes functionality for filtering and searching through the list.
 - The grid has actions: "View Details"
 
@@ -21,7 +21,7 @@ The "Contacts - View" feature allows authenticated users to view existing contac
 ### Story
 **As an** authorized user with the `cas_admin` or `cas_analyst` role,  
 **I want to** view the details of an existing contact,  
-**So that** I can review the contact information.
+**So that** I can review the information.
 
 ### Expected Results
 - Users can view a contact via the [Contacts grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-contacts---view---external).

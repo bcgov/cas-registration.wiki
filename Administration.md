@@ -5,11 +5,11 @@ The "Contacts - View - External" feature provides authenticated users with a con
 
 ### Story
 **As an** authenticated user with the `industry_user` or `industry_user_admin` role,  
-**I want to** view a contacts page with a filterable and searchable list of contacts,  
+**I want to** view a contacts grid with a filterable and searchable list of contacts,  
 **So that** I can easily find and manage contact information.
 
 ### Expected Results
-- After clicking on the contacts tile, users are directed to the [External Contacts grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7763-4553&t=BzpzehtiXCvsBSWE-4).
+- Clicking "Contacts" dashboard tile directs to the [External Contacts grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7763-4553&t=BzpzehtiXCvsBSWE-4).
 - The grid includes functionality for filtering and searching through the list.
 - The grid has actions: "Add Contact"; "View Details"
 
@@ -20,11 +20,11 @@ The "Contacts - View - Internal" feature provides authenticated users with a con
 
 ### Story
 **As an** authenticated user with the `cas_admin` or `cas_analyst` role,  
-**I want to** view a contacts page with a filterable and searchable list of contacts,  
-**So that** I can easily find and manage contact information.
+**I want to** view a contacts grid with a filterable and searchable list of contacts,  
+**So that** I can easily find contact information.
 
 ### Expected Results
-- After clicking on the contacts tile, users are directed to the [Internal Contacts grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7854-90&t=BzpzehtiXCvsBSWE-4).
+- Clicking "Contacts" dashboard tile directs to the [Internal Contacts grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7854-90&t=BzpzehtiXCvsBSWE-4).
 - The grid includes functionality for filtering and searching through the list.
 - The grid has actions: "View Details"
 
@@ -39,8 +39,8 @@ The "Contacts - Add" feature allows authenticated users to manage contacts for t
 **So that** I can efficiently manage the contact information associated with the system.
 
 ### Expected Results
-- Users can add a new contact via the "Contacts" table.
-- Clicking "Add a new contact" opens a form for entering contact details.
+- Users can add a new contact via the "Contacts" grid.
+- Clicking "Add Contact" directs to the form in edit-mode for entering data.
 - If the contact is a BCIERS user, their information is pre-populated in the form.
 - After submitting the form, a confirmation message indicates that the contact has been successfully added.
 
@@ -55,11 +55,41 @@ The "Contacts - Edit" feature allows authenticated users to edit existing contac
 **So that** I can keep the contact information up-to-date.
 
 ### Expected Results
-- Users can view contact details by clicking on a contact row in the "Contacts" table.
-- Users can click "Edit" on the contact's details page, making the fields editable.
+- Users can view a contact via the "Contacts" grid.
+- Clicking "View Details" opens the contact form in read-mode.
+- Clicking "Edit" makes the form fields editable.
 - After making changes, users can submit the updated information.
 - A confirmation message is displayed, indicating that the contact has been successfully edited.
 
+## Feature: Facilities - View - External
+
+### Summary
+The "Facilities - View - External" feature allows authenticated users to view the facilities associated with an operation. Users can sort and search facilities, and access detailed information for each facility.
+
+### Story
+**As an** authorized user with the `industry_user` or `industry_user_admin` role,  
+**I want to** view the facilities of an operation,  
+**So that** I can access detailed information about each facility and manage them effectively.
+
+### Expected Results
+- Users can view facilities via the [External Operations grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-operations---view---external)
+- Clicking "View Facilities" directs to the [External Facilities grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-186&t=gPlMCffm6dxODiyZ-0).
+- The grid includes functionality for filtering and searching through the list.
+- The grid has actions: "Add Facility"; "View Details"
+
+## Feature: Facilities - Facility - View
+
+### Summary
+The "Facilities - Facility - View" feature allows industry users to view detailed information about a specific facility by clicking on the "View Details" link from the Facilities grid.
+
+### Story
+**As an** authenticated industry user,  
+**I want to** view detailed information about a specific facility,  
+**So that** I can review and manage the facility's information.
+
+### Expected Results
+- Users can view a facility via the [External Facilities grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-186&t=gPlMCffm6dxODiyZ-0).
+- Clicking "View Details" directs to the facility form in read-mode.
 
 ## Feature: Facilities - Add
 
@@ -72,7 +102,8 @@ The "Facilities - Add" feature enables authenticated users to add new facilities
 **So that** I can add new facilities to the system.
 
 ### Expected Results
-- On the facilities grid, clicking the "Add Facility" button directs users to the form for adding a new facility.
+- Users can add a facility via the [External Facilities grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-186&t=gPlMCffm6dxODiyZ-0).
+- Clicking "Add Facility" directs to the form in edit-mode for entering data.
 - The form follows the design specifications shown in the provided Figma links:
   - [SFO Facility Form](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/OBPS-App-Designs?node-id=8471-1763&t=M2WIeqIxVnQwNDxr-4)
   - [LFO Facility Form](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/OBPS-App-Designs?node-id=9731-1223&t=M2WIeqIxVnQwNDxr-4)
@@ -88,38 +119,10 @@ The "Facilities - Edit" feature allows authenticated users to modify details of 
 **So that** I can update facility information as needed.
 
 ### Expected Results
-- On the facilities grid, users can click "View Details" for each facility row to navigate to the facility's details page.
-- On the facility details page, clicking "Edit" enables editing mode, making fields editable.
-- After making changes in editing mode, clicking "Submit" saves the changes and displays a confirmation message that the edits have been successfully made.
-
-## Feature: Facilities - View - External
-
-### Summary
-The "Facilities - View - External" feature allows authenticated users to view the facilities associated with an operation. Users can sort and search facilities, and access detailed information for each facility.
-
-### Story
-**As an** authorized user with the `industry_user` or `industry_user_admin` role,  
-**I want to** view the facilities of an operation,  
-**So that** I can access detailed information about each facility and manage them effectively.
-
-### Expected Results
-- Clicking on the Facilities link from the [Operations grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-operations---view---external) directs users to the [External Facilities grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-186&t=gPlMCffm6dxODiyZ-0).
-- The grid includes functionality for filtering and searching through the list.
-
-## Feature: Facilities - Facility - View
-
-### Summary
-The "Facilities - Facility - View" feature allows industry users to view detailed information about a specific facility by clicking on the "View Details" link from the Facilities grid.
-
-### Story
-**As an** authenticated industry user,  
-**I want to** view detailed information about a specific facility,  
-**So that** I can review and manage the facility's information.
-
-### Expected Results
-- When users click on the "View Details" link of a facility in the Facilities grid:
-  - They are redirected to the Facility Information page.
-  - The Facility Information page displays detailed information about the selected facility as per the design specifications.
+- Users can view a facility via the [External Facilities grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-186&t=gPlMCffm6dxODiyZ-0).
+- Clicking "View Details" for each facility row directs to the form in read-mode.
+- Clicking "Edit" enables editing mode, making fields editable.
+- Clicking "Submit" saves the changes and displays a confirmation message that the edits have been successfully made.
 
 ## Feature: Operations - View - External
 

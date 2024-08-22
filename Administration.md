@@ -41,6 +41,7 @@ The "Contacts - Add" feature allows authenticated users to manage contacts for t
 ### Expected Results
 - Users can add a new contact via the [External Contacts grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-contacts---view---external).
 - Clicking "Add Contact" directs to the form in edit-mode for entering data.
+- The form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7763-4690&t=i4vDacOUQzX8ejvl-4).
 - If the contact is a BCIERS user, their information is pre-populated in the form.
 - After submitting the form, a confirmation message indicates that the contact has been successfully added.
 
@@ -58,6 +59,7 @@ The "Contacts - View" feature allows authenticated users to view existing contac
 ### Expected Results
 - Users can view a contact via the [External Contacts grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-contacts---view---external).
 - Clicking "View Details" directs to the form in read-mode.
+- The form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-6&t=i4vDacOUQzX8ejvl-4).
 
 ## Feature: Contacts - Edit
 
@@ -106,7 +108,7 @@ The "Facilities - Add" feature enables authenticated users to add new facilities
 ### Expected Results
 - Users can add a facility via the [External Facilities grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-facilities---view---external).
 - Clicking "Add Facility" directs to the form in edit-mode for entering data.
-- The form disp,ays as designed:
+- The form displays as designed:
   - [SFO Facility Form](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/OBPS-App-Designs?node-id=8471-1763&t=M2WIeqIxVnQwNDxr-4)
   - [LFO Facility Form](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/OBPS-App-Designs?node-id=9731-1223&t=M2WIeqIxVnQwNDxr-4)
 
@@ -119,7 +121,7 @@ The "Facilities - Facility - View" feature allows industry users to view detaile
 ### Story
 **As an** authorized user with the `industry_user` or `industry_user_admin` role, 
 **I want to** view detailed information about a specific facility,  
-**So that** I can review the facility's information.
+**So that** I can review the facility information.
 
 ### Expected Results
 - Users can view a facility via the [External Facilities grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-facilities---view---external).
@@ -181,7 +183,7 @@ The "Operations - Operation - View" feature allows industry users to view detail
 ### Story
 **As an** authorized user with the `industry_user` or `industry_user_admin` role,  
 **I want to** view detailed information about a specific operation,  
-**So that** I can review and manage the operation's information effectively.
+**So that** I can review operation information.
 
 ### Expected Results
 - Users can view an operation via the [External Operations grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-operations---view---external)
@@ -199,11 +201,9 @@ The "Operator - Select an Operator" feature guides authenticated users through t
 **So that** I can proceed to manage contacts and operations for the selected operator.
 
 ### Expected Results
-- After clicking on the "Select Operator" button:
-  - Users are guided through the process of selecting an operator.
-  - The system updates to reflect the selected operator.
-  - Users can now manage contacts and operations for the selected operator.
-
+- Clicking "Select an Operator" dashboard tile directs to form in edit-mode.
+- Form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=15682-258&t=WndKz3L7DSBKHPBo-4).
+- Users are guided through the process of selecting an operator.
 
 ## Feature: Operator - View
 
@@ -213,18 +213,11 @@ The "Operator - View" feature allows authenticated users to view and update thei
 ### Story
 **As an** authorized user with the `industry_user` or `industry_user_admin` role,  
 **I want to** view and update my operator's information,  
-**So that** I can ensure that all operator details are accurate and complete.
+**So that** I can  review the operator information.
+
+
+
 
 ### Expected Results
-- **My Operator Page Access:**
-  - The user with approved access to operator is successfully navigated to the "My Operator" page upon clicking the "My Operator" tile.
-
-- **Editing Mode:**
-  - The user can enter editing mode by clicking the "Edit" button, enabling them to update operator details.
-
-- **Dynamic Form Fields:**
-  - Relevant form fields appear based on the user's selections:
-    - Partnership-related fields appear when a partnership type is selected.
-    - Parent company fields appear when the user indicates the operator has parent companies.
-    - The appropriate field for CRA Business Number or Tax ID Number appears based on the parent company's registration status.
-
+- Clicking "My Operator" dashboard tile directs to form in read-mode.
+- Form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=15414-4601&t=WndKz3L7DSBKHPBo-4)

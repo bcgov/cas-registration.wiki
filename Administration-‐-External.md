@@ -13,10 +13,10 @@ The "Contacts - View" feature provides authenticated users with a contacts grid 
 - The grid includes functionality for filtering and searching through the list.
 - The grid has actions: "Add Contact"; "View Details"
 
-## Feature: Contacts - Add
+## Feature: Contacts - Contact - Add
 
 ### Summary
-The "Contacts - Add" feature allows authenticated users to manage contacts for the BCIERS system. The feature includes adding new contacts, pre-populating information for existing BCIERS users, and confirming successful contact additions.
+The "Contacts - Contact - Add" feature allows authenticated users to manage contacts for the BCIERS system. The feature includes adding new contacts, pre-populating information for existing BCIERS users, and confirming successful contact additions.
 
 ### Story
 **As an** authorized user with the `industry_user_admin` role,  
@@ -31,10 +31,10 @@ The "Contacts - Add" feature allows authenticated users to manage contacts for t
 - Clicking "Submit" confirmation message indicates that the contact has been successfully added.
 
 
-## Feature: Contacts - View
+## Feature: Contacts - Contact - View
 
 ### Summary
-The "Contacts - View" feature allows authenticated users to view existing contact information. 
+The "Contacts - Contact - View" feature allows authenticated users to view existing contact information. 
 
 ### Story
 **As an** authorized user with the `industry_user` or `industry_user_admin` role,  
@@ -46,10 +46,10 @@ The "Contacts - View" feature allows authenticated users to view existing contac
 - Clicking "View Details" directs to the form in read-mode.
 - The form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-6&t=i4vDacOUQzX8ejvl-4).
 
-## Feature: Contacts - Edit
+## Feature: Contacts - Contact - Edit
 
 ### Summary
-The "Contacts - Edit" feature allows authenticated users to edit existing contact information. This feature includes navigating to a contact's details page, switching to editing mode, and confirming successful updates.
+The "Contacts - Contact - Edit" feature allows authenticated users to edit existing contact information. This feature includes navigating to a contact's details page, switching to editing mode, and confirming successful updates.
 
 ### Story
 **As an** authorized user with the `industry_user_admin` role,  
@@ -79,10 +79,10 @@ The "Facilities - View" feature allows authenticated users to view the facilitie
 - The grid has actions: "Add Facility"; "View Details"
 
 
-## Feature: Facilities - Add
+## Feature: Facilities - Facility - Add
 
 ### Summary
-The "Facilities - Add" feature enables authenticated users to add new facilities by filling out the required information in the facility form.
+The "Facilities - Facility - Add" feature enables authenticated users to add new facilities by filling out the required information in the facility form.
 
 ### Story
 **As an** authorized user with the `industry_user` or `industry_user_admin` role,  
@@ -113,10 +113,11 @@ The "Facilities - Facility - View" feature allows industry users to view detaile
 - Form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-494&t=i4vDacOUQzX8ejvl-4)
 
 
-## Feature: Facilities - Edit
+## Feature: Facilities - Facility - Edit
 
 ### Summary
-The "Facilities - Edit" feature allows authenticated users to modify details of their facilities. Users can navigate to a facility's details page, enter edit mode, and save their changes.
+The "Facilities - Facility - Edit
+" feature allows authenticated users to modify details of their facilities. Users can navigate to a facility's details page, enter edit mode, and save their changes.
 
 ### Story
 **As an** authorized user with the `industry_user` or `industry_user_admin` role,  

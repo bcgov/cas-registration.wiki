@@ -129,6 +129,7 @@ The "Facilities - Facility - Edit" feature allows authenticated users to edit ex
 ### Expected Results
 - Users can view a facility via the [Facilities grid](https://github.com/bcgov/cas-registration/wiki/Administration-%E2%80%90-External#feature-facilities---view)
 - Clicking "View Details" directs to the form in read-mode.
+- Form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-494&t=i4vDacOUQzX8ejvl-4)
 - Clicking "Edit" enables editing mode.
 - Clicking "Submit" saves the changes and displays a confirmation message that the edits have been successful.
 

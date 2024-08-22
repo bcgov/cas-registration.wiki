@@ -6,7 +6,7 @@ The "Contacts - View - External" feature provides authenticated users with a con
 ### Story
 **As an** authenticated user with the `industry_user` or `industry_user_admin` role,  
 **I want to** view a contacts grid with a filterable and searchable list of contacts,  
-**So that** I can easily find and manage contact information.
+**So that** I can easily find contact information.
 
 ### Expected Results
 - Clicking "Contacts" dashboard tile directs to the [External Contacts grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7763-4553&t=BzpzehtiXCvsBSWE-4).

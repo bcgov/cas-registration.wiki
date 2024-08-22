@@ -39,7 +39,7 @@ The "Contacts - Add" feature allows authenticated users to manage contacts for t
 **So that** I can efficiently manage the contact information associated with the system.
 
 ### Expected Results
-- Users can add a new contact via the [External Contacts grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7763-4553&t=BzpzehtiXCvsBSWE-4).
+- Users can add a new contact via the [External Contacts grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-contacts---view---external).
 - Clicking "Add Contact" directs to the form in edit-mode for entering data.
 - If the contact is a BCIERS user, their information is pre-populated in the form.
 - After submitting the form, a confirmation message indicates that the contact has been successfully added.
@@ -56,7 +56,7 @@ The "Contacts - View" feature allows authenticated users to view existing contac
 **So that** I can review the contact information.
 
 ### Expected Results
-- Users can view a contact via the [[External Contacts grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7763-4553&t=BzpzehtiXCvsBSWE-4).
+- Users can view a contact via the [External Contacts grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-contacts---view---external).
 - Clicking "View Details" directs to the form in read-mode.
 
 ## Feature: Contacts - Edit
@@ -70,7 +70,7 @@ The "Contacts - Edit" feature allows authenticated users to edit existing contac
 **So that** I can keep the contact information up-to-date.
 
 ### Expected Results
-- Users can view a contact via the [External Contacts grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7763-4553&t=BzpzehtiXCvsBSWE-4).
+- Users can view a contact via the [External Contacts grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-contacts---view---external).
 - Clicking "View Details" directs to the form in read-mode.
 - Clicking "Edit" makes the form fields editable.
 - After making changes, users can submit the updated information.
@@ -104,7 +104,7 @@ The "Facilities - Add" feature enables authenticated users to add new facilities
 **So that** I can add new facilities to the system.
 
 ### Expected Results
-- Users can add a facility via the [External Facilities grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-186&t=gPlMCffm6dxODiyZ-0).
+- Users can add a facility via the [External Facilities grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-facilities---view---external).
 - Clicking "Add Facility" directs to the form in edit-mode for entering data.
 - The form follows the design specifications shown in the provided Figma links:
   - [SFO Facility Form](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/OBPS-App-Designs?node-id=8471-1763&t=M2WIeqIxVnQwNDxr-4)
@@ -122,7 +122,7 @@ The "Facilities - Facility - View" feature allows industry users to view detaile
 **So that** I can review the facility's information.
 
 ### Expected Results
-- Users can view a facility via the [External Facilities grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-186&t=gPlMCffm6dxODiyZ-0).
+- Users can view a facility via the [External Facilities grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-facilities---view---external).
 - Clicking "View Details" directs to the form in read-mode.
 
 ## Feature: Facilities - Edit
@@ -136,7 +136,7 @@ The "Facilities - Edit" feature allows authenticated users to modify details of 
 **So that** I can update facility information as needed.
 
 ### Expected Results
-- Users can view a facility via the [External Facilities grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-186&t=gPlMCffm6dxODiyZ-0).
+- Users can view a facility via the [External Facilities grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-facilities---view---external).
 - Clicking "View Details" directs to the form in read-mode.
 - Clicking "Edit" enables editing mode, making fields editable.
 - Clicking "Submit" saves the changes and displays a confirmation message that the edits have been successfully made.
@@ -167,7 +167,7 @@ The "Operations - View - Internal" feature allows authenticated users to view th
 **So that** I can access detailed information about each operation.
 
 ### Expected Results
-- Clicking on the Operations tile from the dashboard directs users to the [Internal Operations grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7861-688&t=K2rDFmdmWLK3cRx2-0).
+- Clicking on the "Operations" dashboard tile directs to the [Internal Operations grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7861-688&t=K2rDFmdmWLK3cRx2-0).
 - The grid includes functionality for filtering and searching through the list.
 - The grid has action columns: "View Facilities" and "View Operation Information."
 

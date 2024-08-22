@@ -37,8 +37,8 @@ The "Facilities - View" feature allows authenticated users to efficiently locate
 
 ### Story
 **As an** authenticated user with the `cas_admin` or `cas_analyst` role,  
-**I want to** view a contacts grid with a filterable and searchable list of contacts,  
-**So that** I can easily find contacts.
+**I want to** view a grid with a filterable and searchable list of facilities,  
+**So that** I can easily find facilities.
 
 
 ### Expected Results

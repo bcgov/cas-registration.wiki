@@ -1,7 +1,7 @@
 ## Feature: Contacts - View
 
 ### Summary
-The "Contacts - View" feature provides authenticated users with a contacts grid to efficiently locate and manage information.
+The "Contacts - View" feature allows authenticated users to efficiently locate and manage contact information.
 
 ### Story
 **As an** authenticated user with the `industry_user` or `industry_user_admin` role,  

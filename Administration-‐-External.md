@@ -6,7 +6,7 @@ The "Contacts - View" feature provides authenticated users with a contacts grid 
 ### Story
 **As an** authenticated user with the `industry_user` or `industry_user_admin` role,  
 **I want to** view a contacts grid with a filterable and searchable list of contacts,  
-**So that** I can easily find and manage contact information.
+**So that** I can easily find and manage contacts.
 
 ### Expected Results
 - Clicking "Contacts" dashboard tile directs to the contacts grid.
@@ -40,7 +40,7 @@ The "Contacts - Contact - View" feature allows authenticated users to view exist
 ### Story
 **As an** authorized user with the `industry_user` or `industry_user_admin` role,  
 **I want to** view the details of an existing contact,  
-**So that** I can review the contact information.
+**So that** I can review the information.
 
 ### Expected Results
 - Users can view a contact via the [Contacts grid](https://github.com/bcgov/cas-registration/wiki/Administration-%E2%80%90-External#feature-contacts---view).
@@ -55,7 +55,7 @@ The "Contacts - Contact - Edit" feature allows authenticated users to edit exist
 ### Story
 **As an** authorized user with the `industry_user_admin` role,  
 **I want to** edit the details of an existing contact,  
-**So that** I can keep the contact information up-to-date.
+**So that**I can update the information as needed.
 
 ### Expected Results
 - Users can edit a contact via the [Contacts grid](https://github.com/bcgov/cas-registration/wiki/Administration-%E2%80%90-External#feature-contacts---view).
@@ -71,7 +71,7 @@ The "Facilities - View" feature allows authenticated users to to efficiently loc
 ### Story
 **As an** authorized user with the `industry_user` or `industry_user_admin` role,  
 **I want to** view the facilities of an operation,  
-**So that** I can access detailed information about each facility and manage them effectively.
+**So that** I can easily find and manage facilities.
 
 ### Expected Results
 - Users can view facilities via the [Operations grid](https://github.com/bcgov/cas-registration/wiki/Administration-%E2%80%90-External#feature-operations---view)
@@ -83,7 +83,7 @@ The "Facilities - View" feature allows authenticated users to to efficiently loc
 ## Feature: Facilities - Facility - Add
 
 ### Summary
-The "Facilities - Facility - Add" feature enables authenticated users to add new facilities.
+The "Facilities - Facility - Add" feature allows authenticated users to add new facilities.
 
 ### Story
 **As an** authorized user with the `industry_user` or `industry_user_admin` role,  
@@ -101,12 +101,12 @@ The "Facilities - Facility - Add" feature enables authenticated users to add new
 ## Feature: Facilities - Facility - View
 
 ### Summary
-The "Facilities - Facility - View" feature allows industry users to view detailed information about a specific facility.
+The "Facilities - Facility - View" feature allows authenticated users to view existing facility information. 
 
 ### Story
 **As an** authorized user with the `industry_user` or `industry_user_admin` role,  
-**I want to** view detailed information about a specific facility,  
-**So that** I can review the facility information.
+**I want to** view the details of an existing facility, 
+**So that** I can review the information.
 
 ### Expected Results
 - Users can view a facility via the [Facilities grid](https://github.com/bcgov/cas-registration/wiki/Administration-%E2%80%90-External#feature-facilities---view)
@@ -117,13 +117,12 @@ The "Facilities - Facility - View" feature allows industry users to view detaile
 ## Feature: Facilities - Facility - Edit
 
 ### Summary
-The "Facilities - Facility - Edit
-" feature allows authenticated users to modify details of their facilities. Users can navigate to a facility's details page, enter edit mode, and save their changes.
+The "Facilities - Facility - Edit" feature allows authenticated users to edit existing facility information.
 
 ### Story
 **As an** authorized user with the `industry_user` or `industry_user_admin` role,  
-**I want to** edit the details of a specific facility,  
-**So that** I can update facility information as needed.
+**I want to** edit the details s of an existing facility, 
+**So that**I can update the information as needed.
 
 ### Expected Results
 - Users can view a facility via the [Facilities grid](https://github.com/bcgov/cas-registration/wiki/Administration-%E2%80%90-External#feature-facilities---view)
@@ -139,7 +138,7 @@ The "Operations - View" feature allows authenticated users to view the operation
 ### Story
 **As an** authorized user with the `industry_user` or `industry_user_admin` role,  
 **I want to** view the operations associated with my operator,  
-**So that** I can access detailed information about each operation and manage them effectively.
+**So that** I can easily find and manage operations.
 
 ### Expected Results
 - Clicking on the Operations tile from the dashboard directs users to the [Operations grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7861-688&t=CVbIoidgkkfqc1l0-0).
@@ -153,8 +152,8 @@ The "Operations - Operation - View" feature allows industry users to view detail
 
 ### Story
 **As an** authorized user with the `industry_user` or `industry_user_admin` role,  
-**I want to** view detailed information about a specific operation,  
-**So that** I can review operation information.
+**I want to** view the details of an existing operation,  
+**So that** I can review the information.
 
 ### Expected Results
 - Users can view an operation via the [Operations grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-operations---view)
@@ -183,8 +182,8 @@ The "Operator - View" feature allows authenticated users to view and update thei
 
 ### Story
 **As an** authorized user with the `industry_user` or `industry_user_admin` role,  
-**I want to** view and update my operator's information,  
-**So that** I can review the operator information.
+**I want to** view the details of my operator,  
+**So that** I can review the information.
 
 
 ### Expected Results

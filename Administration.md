@@ -36,7 +36,7 @@ The "Contacts - Add" feature allows authenticated users to manage contacts for t
 ### Story
 **As an** authorized user with the `industry_user_admin` role,  
 **I want to** add new contacts,  
-**So that** I can efficiently manage the contact information associated with the system.
+**So that** I can manage the contacts associated with the system.
 
 ### Expected Results
 - Users can add a new contact via the [External Contacts grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-contacts---view---external).

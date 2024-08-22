@@ -16,7 +16,7 @@ The "Contacts - View - External" feature provides authenticated users with a con
 ## Feature: Contacts - View - Internal
 
 ### Summary
-The "Contacts - View - Internal" feature provides authenticated users with a contacts grid to efficiently locate and manage contact information.
+The "Contacts - View - Internal" feature provides authenticated users with a contacts grid to efficiently locate contact information.
 
 ### Story
 **As an** authenticated user with the `cas_admin` or `cas_analyst` role,  

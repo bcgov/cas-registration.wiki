@@ -38,8 +38,8 @@ The "Contacts - Contact - Add" feature allows authenticated users to add new con
 
 ### Story
 **As an** authorized user with the `industry_user_admin` role,  
-**I want to** add new contacts,  
-**So that** I can manage the contacts associated with the system.
+**I want to** add a new contact,  
+**So that** I can manage the contacts.
 
 ### Expected Results
 - Users can add a new contact via the [Contacts grid](https://github.com/bcgov/cas-registration/wiki/Administration-%E2%80%90-External#feature-contacts---view).
@@ -109,8 +109,8 @@ The "Facilities - Facility - Add" feature allows authenticated users to add new 
 
 ### Story
 **As an** authorized user with the `industry_user` or `industry_user_admin` role,  
-**I want to** fill out and submit registration information for new facilities,  
-**So that** I can add new facilities to the system.
+**I want to** add a new facility,  
+**So that** I can manage facilities.
 
 ### Expected Results
 - Users can add a facility via the [Facilities grid](https://github.com/bcgov/cas-registration/wiki/Administration-%E2%80%90-External#feature-facilities---view).

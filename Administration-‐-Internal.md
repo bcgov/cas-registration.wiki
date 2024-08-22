@@ -31,18 +31,19 @@ The "Contacts - View" feature allows authenticated users to view existing contac
 ## Feature: Facilities - View
 
 ### Summary
-The "Facilities - View - External" feature allows authenticated users to efficiently locate information.
+The "Facilities - View" feature allows authenticated users to efficiently locate information.
 
 ### Story
-**As an** authorized user with the `industry_user` or `industry_user_admin` role,  
+**As an** authorized user with the `cas_admin` or `cas_analyst` role, 
 **I want to** view the facilities of an operation,  
 **So that** I can review the information.
 
 ### Expected Results
-- Users can view facilities via the [External Operations grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-operations---view---external)
-- Clicking "View Facilities" directs to the [External Facilities grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-186&t=gPlMCffm6dxODiyZ-0).
+- Users can view facilities via the [Operations grid](https://github.com/bcgov/cas-registration/wiki/Administration-%E2%80%90-Internal#feature-operations---view)
+- Clicking "View Facilities" directs to the facilities grid
+- The grid displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-186&t=gPlMCffm6dxODiyZ-0).
 - The grid includes functionality for filtering and searching through the list.
-- The grid has actions: "Add Facility"; "View Details"
+- The grid has actions: "View Details"
 
 
 ## Feature: Facilities - Facility - View

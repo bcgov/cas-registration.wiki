@@ -39,10 +39,25 @@ The "Contacts - Add" feature allows authenticated users to manage contacts for t
 **So that** I can efficiently manage the contact information associated with the system.
 
 ### Expected Results
-- Users can add a new contact via the "Contacts" grid.
+- Users can add a new contact via the [External Contacts grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7763-4553&t=BzpzehtiXCvsBSWE-4).
 - Clicking "Add Contact" directs to the form in edit-mode for entering data.
 - If the contact is a BCIERS user, their information is pre-populated in the form.
 - After submitting the form, a confirmation message indicates that the contact has been successfully added.
+
+
+## Feature: Contacts - View
+
+### Summary
+The "Contacts - View" feature allows authenticated users to view existing contact information. 
+
+### Story
+**As an** authorized user with the `industry_user_admin` role,  
+**I want to** view the details of an existing contact,  
+**So that** I can review the contact information.
+
+### Expected Results
+- Users can view a contact via the [[External Contacts grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7763-4553&t=BzpzehtiXCvsBSWE-4).
+- Clicking "View Details" directs to the form in read-mode.
 
 ## Feature: Contacts - Edit
 
@@ -55,8 +70,8 @@ The "Contacts - Edit" feature allows authenticated users to edit existing contac
 **So that** I can keep the contact information up-to-date.
 
 ### Expected Results
-- Users can view a contact via the "Contacts" grid.
-- Clicking "View Details" opens the contact form in read-mode.
+- Users can view a contact via the [External Contacts grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7763-4553&t=BzpzehtiXCvsBSWE-4).
+- Clicking "View Details" directs to the form in read-mode.
 - Clicking "Edit" makes the form fields editable.
 - After making changes, users can submit the updated information.
 - A confirmation message is displayed, indicating that the contact has been successfully edited.
@@ -77,19 +92,6 @@ The "Facilities - View - External" feature allows authenticated users to view th
 - The grid includes functionality for filtering and searching through the list.
 - The grid has actions: "Add Facility"; "View Details"
 
-## Feature: Facilities - Facility - View
-
-### Summary
-The "Facilities - Facility - View" feature allows industry users to view detailed information about a specific facility by clicking on the "View Details" link from the Facilities grid.
-
-### Story
-**As an** authenticated industry user,  
-**I want to** view detailed information about a specific facility,  
-**So that** I can review and manage the facility's information.
-
-### Expected Results
-- Users can view a facility via the [External Facilities grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-186&t=gPlMCffm6dxODiyZ-0).
-- Clicking "View Details" directs to the facility form in read-mode.
 
 ## Feature: Facilities - Add
 
@@ -108,6 +110,21 @@ The "Facilities - Add" feature enables authenticated users to add new facilities
   - [SFO Facility Form](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/OBPS-App-Designs?node-id=8471-1763&t=M2WIeqIxVnQwNDxr-4)
   - [LFO Facility Form](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/OBPS-App-Designs?node-id=9731-1223&t=M2WIeqIxVnQwNDxr-4)
 
+
+## Feature: Facilities - Facility - View
+
+### Summary
+The "Facilities - Facility - View" feature allows industry users to view detailed information about a specific facility by clicking on the "View Details" link from the Facilities grid.
+
+### Story
+**As an** authenticated industry user,  
+**I want to** view detailed information about a specific facility,  
+**So that** I can review the facility's information.
+
+### Expected Results
+- Users can view a facility via the [External Facilities grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-186&t=gPlMCffm6dxODiyZ-0).
+- Clicking "View Details" directs to the form in read-mode.
+
 ## Feature: Facilities - Edit
 
 ### Summary
@@ -120,7 +137,7 @@ The "Facilities - Edit" feature allows authenticated users to modify details of 
 
 ### Expected Results
 - Users can view a facility via the [External Facilities grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-186&t=gPlMCffm6dxODiyZ-0).
-- Clicking "View Details" for each facility row directs to the form in read-mode.
+- Clicking "View Details" directs to the form in read-mode.
 - Clicking "Edit" enables editing mode, making fields editable.
 - Clicking "Submit" saves the changes and displays a confirmation message that the edits have been successfully made.
 

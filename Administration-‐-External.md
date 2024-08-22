@@ -170,7 +170,7 @@ The "Operations - Operation - View" feature allows authenticated users to view i
 ## Feature: Operator - Select
 
 ### Summary
-The "Operator - Select an Operator" feature guides authenticated users through the process of selecting an operator within the system. This is a prerequisite to accessing and managing contact information for the operator.
+The "Operator - Select" feature guides authenticated users through the process of selecting an operator within the system. This is a prerequisite to accessing and managing contact information for the operator.
 
 ### Story
 **As an** authenticated user with the `industry_user_admin` role,  

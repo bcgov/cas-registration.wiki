@@ -2,6 +2,7 @@
 
 ### Summary
 The "Contacts - View" feature allows authenticated users to efficiently locate contact information.
+
 ### Story
 **As an** authenticated user with the `cas_admin` or `cas_analyst` role,  
 **I want to** view a contacts grid with a filterable and searchable list of contacts,  
@@ -33,10 +34,12 @@ The "Contacts - Contact - View" feature allows authenticated users to view infor
 ### Summary
 The "Facilities - View" feature allows authenticated users to efficiently locate facility information.
 
+
 ### Story
-**As an** authorized user with the `cas_admin` or `cas_analyst` role, 
-**I want to** view the facilities of an operation,  
-**So that** I can review the information.
+**As an** authenticated user with the `cas_admin` or `cas_analyst` role,  
+**I want to** view a contacts grid with a filterable and searchable list of contacts,  
+**So that** I can easily find contacts.
+
 
 ### Expected Results
 - Users can view facilities via the [Operations grid](https://github.com/bcgov/cas-registration/wiki/Administration-%E2%80%90-Internal#feature-operations---view).

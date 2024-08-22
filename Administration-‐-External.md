@@ -6,7 +6,7 @@ The "Contacts - View" feature allows authenticated users to efficiently locate a
 ### Story
 **As an** authenticated user with the `industry_user` or `industry_user_admin` role,  
 **I want to** view a contacts grid with a filterable and searchable list of contacts,  
-**So that** I can easily find and manage contacts.
+**So that** I can easily find and manage information.
 
 ### Expected Results
 - Clicking "Contacts" dashboard tile directs to the contacts grid.

@@ -55,8 +55,8 @@ The "Facilities - View" feature allows authenticated users to efficiently locate
 The "Facilities - Facility - View" feature allows authenticated users to view information for a specific facility.
 
 ### Story
-**As an** authorized user with the `cas_admin` or `cas_analyst` role, 
-**I want to** view detailed information about an existing facility,  
+**As an** authorized user with the `cas_admin` or `cas_analyst` role,  
+**I want to** view the details of an existing facility,  
 **So that** I can review the information.
 
 ### Expected Results
@@ -87,8 +87,8 @@ The "Operations - Operation - View" feature allows authenticated users to view i
 
 ### Story
 **As an** authorized user with the `cas_admin` or `cas_analyst` role,  
-**I want to** view detailed information about a specific operation,  
-**So that** I can review operation information.
+**I want to** view the details of an existing operation,  
+**So that** I can review the information.
 
 ### Expected Results
 - Users can view an operation via the [Operations grid](https://github.com/bcgov/cas-registration/wiki/Administration-%E2%80%90-Internal/_edit#feature-operations---view)

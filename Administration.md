@@ -106,10 +106,10 @@ The "Facilities - View - External" feature allows authenticated users to view th
 - When clicking on the Facilities link from the [Operations grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-operations---view---external), the user is directed to the [External Facilities grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-186&t=gPlMCffm6dxODiyZ-0)
 - The grid includes functionality for filtering and searching through the list.
 
-## Feature: Facilities - Facility - Details
+## Feature: Facilities - Facility - View
 
 ### Summary
-The "Facilities - Facility - Details" feature allows industry users to view detailed information about a specific facility by clicking on the "View Details" link from the Facilities grid.
+The "Facilities - Facility - View" feature allows industry users to view detailed information about a specific facility by clicking on the "View Details" link from the Facilities grid.
 
 ### Story
 **As an** authenticated industry user,    
@@ -137,22 +137,6 @@ The "Operations - View - External" feature allows authenticated users to view th
 - The grid includes functionality for filtering and searching through the list.
 - The grid has action columns: "View Facilities" and "View Operation Information"
 
-## Feature: Operations - Operation Information - View
-
-### Summary
-The "Operations - Operation Information - View" feature allows industry users to view detailed information about a specific operation by clicking on the "View Details" link from the Operations grid.
-
-### Story
-**As an** authenticated industry user,  
-**I want to** view detailed information about a specific operation,  
-**So that** I can review and manage the operation's information effectively.
-
-### Expected Results
-- When the user clicks on the "View Details" link of an operation in the Operations grid:
-  - The user is redirected to the Operation Details page.
-  - The Operation Details page displays detailed information about the selected operation as shown in the prototype.
-
-
 ## Feature: Operations - View - Internal
 
 ### Summary
@@ -167,6 +151,22 @@ The "Operations - View - Internal" feature allows authenticated users to view th
 - When clicking on the Operations tile from the dashboard, the user is directed to the [Internal Operations grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7861-688&t=K2rDFmdmWLK3cRx2-0)
 - The grid includes functionality for filtering and searching through the list.
 - The grid has action columns: "View Facilities" and "View Operation Information"
+
+
+## Feature: Operations - Operation - View
+
+### Summary
+The "Operations - Operation - View" feature allows industry users to view detailed information about a specific operation by clicking on the "View Details" link from the Operations grid.
+
+### Story
+**As an** authenticated industry user,  
+**I want to** view detailed information about a specific operation,  
+**So that** I can review and manage the operation's information effectively.
+
+### Expected Results
+- When the user clicks on the "View Details" link of an operation in the Operations grid:
+  - The user is redirected to the Operation Details page.
+  - The Operation Details page displays detailed information about the selected operation as shown in the prototype.
 
 
 ## Feature: Operator - Select an Operator

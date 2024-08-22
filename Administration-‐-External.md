@@ -60,6 +60,7 @@ The "Contacts - Contact - Edit" feature allows authenticated users to edit exist
 ### Expected Results
 - Users can edit a contact via the [Contacts grid](https://github.com/bcgov/cas-registration/wiki/Administration-%E2%80%90-External#feature-contacts---view).
 - Clicking "View Details" directs to the form in read-mode.
+- The form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-6&t=i4vDacOUQzX8ejvl-4).
 - Clicking "Edit" enables editing mode.
 - Clicking "Submit" saves the changes and displays a confirmation message that the edits have been successful.
 

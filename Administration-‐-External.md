@@ -84,7 +84,6 @@ The "Facilities - View" feature allows authenticated users to to efficiently loc
 - The grid has actions: "Add Facility"; "View Details"
 
 
-
 ## Feature: Facilities - Facility - View
 
 ### Summary
@@ -92,7 +91,7 @@ The "Facilities - Facility - View" feature allows authenticated users to view in
 
 ### Story
 **As an** authorized user with the `industry_user` or `industry_user_admin` role,  
-**I want to** view the details of an existing facility, 
+**I want to** view the details of an existing facility,  
 **So that** I can review the information.
 
 ### Expected Results

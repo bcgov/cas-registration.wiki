@@ -1,7 +1,7 @@
 ## Feature: Contacts - View
 
 ### Summary
-The "Contacts - View" feature provides authenticated users with a contacts grid to efficiently locate and manage contact information.
+The "Contacts - View" feature provides authenticated users with a contacts grid to efficiently locate and manage information.
 
 ### Story
 **As an** authenticated user with the `industry_user` or `industry_user_admin` role,  
@@ -17,7 +17,7 @@ The "Contacts - View" feature provides authenticated users with a contacts grid 
 ## Feature: Contacts - Contact - Add
 
 ### Summary
-The "Contacts - Contact - Add" feature allows authenticated users to manage contacts for the BCIERS system. The feature includes adding new contacts, pre-populating information for existing BCIERS users, and confirming successful contact additions.
+The "Contacts - Contact - Add" feature allows authenticated users to add new contacts.
 
 ### Story
 **As an** authorized user with the `industry_user_admin` role,  
@@ -50,7 +50,7 @@ The "Contacts - Contact - View" feature allows authenticated users to view exist
 ## Feature: Contacts - Contact - Edit
 
 ### Summary
-The "Contacts - Contact - Edit" feature allows authenticated users to edit existing contact information. This feature includes navigating to a contact's details page, switching to editing mode, and confirming successful updates.
+The "Contacts - Contact - Edit" feature allows authenticated users to edit existing contact information.
 
 ### Story
 **As an** authorized user with the `industry_user_admin` role,  
@@ -66,7 +66,7 @@ The "Contacts - Contact - Edit" feature allows authenticated users to edit exist
 ## Feature: Facilities - View
 
 ### Summary
-The "Facilities - View" feature allows authenticated users to view the facilities associated with an operation. Users can sort and search facilities, and access detailed information for each facility.
+The "Facilities - View" feature allows authenticated users to to efficiently locate and manage information.
 
 ### Story
 **As an** authorized user with the `industry_user` or `industry_user_admin` role,  
@@ -83,7 +83,7 @@ The "Facilities - View" feature allows authenticated users to view the facilitie
 ## Feature: Facilities - Facility - Add
 
 ### Summary
-The "Facilities - Facility - Add" feature enables authenticated users to add new facilities by filling out the required information in the facility form.
+The "Facilities - Facility - Add" feature enables authenticated users to add new facilities.
 
 ### Story
 **As an** authorized user with the `industry_user` or `industry_user_admin` role,  

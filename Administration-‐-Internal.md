@@ -31,7 +31,7 @@ The "Contacts - Contact - View" feature allows authenticated users to view exist
 ## Feature: Facilities - View
 
 ### Summary
-The "Facilities - View" feature allows authenticated users to efficiently locate facilities information.
+The "Facilities - View" feature allows authenticated users to efficiently locate facility information.
 
 ### Story
 **As an** authorized user with the `cas_admin` or `cas_analyst` role, 

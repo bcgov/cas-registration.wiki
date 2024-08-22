@@ -51,7 +51,7 @@ The "Contacts - Add" feature allows authenticated users to manage contacts for t
 The "Contacts - View" feature allows authenticated users to view existing contact information. 
 
 ### Story
-**As an** authorized user with the `industry_user_admin` role,  
+**As an** authorized user with the `industry_user` or `industry_user_admin` role,  
 **I want to** view the details of an existing contact,  
 **So that** I can review the contact information.
 
@@ -106,7 +106,7 @@ The "Facilities - Add" feature enables authenticated users to add new facilities
 ### Expected Results
 - Users can add a facility via the [External Facilities grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-facilities---view---external).
 - Clicking "Add Facility" directs to the form in edit-mode for entering data.
-- The form follows the design specifications shown in the provided Figma links:
+- The form disp,ays as designed:
   - [SFO Facility Form](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/OBPS-App-Designs?node-id=8471-1763&t=M2WIeqIxVnQwNDxr-4)
   - [LFO Facility Form](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/OBPS-App-Designs?node-id=9731-1223&t=M2WIeqIxVnQwNDxr-4)
 
@@ -117,13 +117,15 @@ The "Facilities - Add" feature enables authenticated users to add new facilities
 The "Facilities - Facility - View" feature allows industry users to view detailed information about a specific facility by clicking on the "View Details" link from the Facilities grid.
 
 ### Story
-**As an** authenticated industry user,  
+**As an** authorized user with the `industry_user` or `industry_user_admin` role, 
 **I want to** view detailed information about a specific facility,  
 **So that** I can review the facility's information.
 
 ### Expected Results
 - Users can view a facility via the [External Facilities grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-facilities---view---external).
 - Clicking "View Details" directs to the form in read-mode.
+- Form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-494&t=i4vDacOUQzX8ejvl-4)
+
 
 ## Feature: Facilities - Edit
 
@@ -177,14 +179,14 @@ The "Operations - View - Internal" feature allows authenticated users to view th
 The "Operations - Operation - View" feature allows industry users to view detailed information about a specific operation by clicking on the "View Details" link from the Operations grid.
 
 ### Story
-**As an** authenticated industry user,  
+**As an** authorized user with the `industry_user` or `industry_user_admin` role,  
 **I want to** view detailed information about a specific operation,  
 **So that** I can review and manage the operation's information effectively.
 
 ### Expected Results
-- When users click on the "View Details" link of an operation in the Operations grid:
-  - They are redirected to the Operation Details page.
-  - The Operation Details page displays detailed information about the selected operation as shown in the prototype.
+- Users can view an operation via the [External Operations grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-operations---view---external)
+- Clicking "View Details" directs to the form in read-mode.
+- Form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7763-4336&t=i4vDacOUQzX8ejvl-4)
 
 ## Feature: Operator - Select
 

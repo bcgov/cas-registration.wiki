@@ -75,7 +75,8 @@ The "Facilities - View" feature allows authenticated users to to efficiently loc
 
 ### Expected Results
 - Users can view facilities via the [Operations grid](https://github.com/bcgov/cas-registration/wiki/Administration-%E2%80%90-External#feature-operations---view)
-- Clicking "View Facilities" directs to the [External Facilities grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-186&t=gPlMCffm6dxODiyZ-0).
+- Clicking "View Facilities" directs to the facilities grid.
+- The grid displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-186&t=gPlMCffm6dxODiyZ-0).
 - The grid includes functionality for filtering and searching through the list.
 - The grid has actions: "Add Facility"; "View Details"
 
@@ -141,7 +142,8 @@ The "Operations - View" feature allows authenticated users to view the operation
 **So that** I can easily find and manage operations.
 
 ### Expected Results
-- Clicking on the Operations tile from the dashboard directs users to the [Operations grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7861-688&t=CVbIoidgkkfqc1l0-0).
+- Clicking "Operations" dashboard tile directs to the operations grid.
+- The gird displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7861-688&t=CVbIoidgkkfqc1l0-0).
 - The grid includes functionality for filtering and searching through the list.
 - The grid has action columns: "View Facilities" and "View Operation Information."
 

@@ -1,35 +1,3 @@
-## Feature: Contacts - Add
-
-### Summary
-The "Contacts - Add" feature allows authenticated users to manage contacts for an operator. The feature includes adding new contacts, pre-populating information for existing BCIERS users, and confirming successful contact additions.
-
-### Story
-**As an** authorized user with the `industry_user_admin` role,  
-**I want to** add new contacts for my operator,  
-**So that** I can efficiently manage the contact information associated with my operations.
-
-### Expected Results
-- Users can add a new contact via the "Contacts" table.
-- Clicking "Add a new contact" opens a form for entering contact details.
-- If the contact is a BCIERS user, their information is pre-populated in the form.
-- After submitting the form, a confirmation message indicates that the contact has been successfully added.
-
-## Feature: Contacts - Edit
-
-### Summary
-The "Contacts - Edit" feature allows authenticated users to edit existing contact information associated with their operator. This feature includes navigating to a contact's details page, switching to editing mode, and confirming successful updates.
-
-### Story
-**As an** authorized user with the `industry_user_admin` role,  
-**I want to** edit the details of an existing contact,  
-**So that** I can keep the contact information up-to-date for my operator.
-
-### Expected Results
-- Users can view contact details by clicking on a contact row in the "Contacts" table.
-- Users can click "Edit" on the contact's details page, making the fields editable.
-- After making changes, users can submit the updated information.
-- A confirmation message is displayed, indicating that the contact has been successfully edited.
-
 ## Feature: Contacts - View - External
 
 ### Summary
@@ -43,6 +11,7 @@ The "Contacts - View - External" feature provides authenticated users with a con
 ### Expected Results
 - After clicking on the contacts tile, users are directed to the [External Contacts grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7763-4553&t=BzpzehtiXCvsBSWE-4).
 - The grid includes functionality for filtering and searching through the list.
+- The grid has actions: "Add Contact"; "View Details"
 
 ## Feature: Contacts - View - Internal
 
@@ -57,6 +26,40 @@ The "Contacts - View - Internal" feature provides authenticated users with a con
 ### Expected Results
 - After clicking on the contacts tile, users are directed to the [Internal Contacts grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7854-90&t=BzpzehtiXCvsBSWE-4).
 - The grid includes functionality for filtering and searching through the list.
+- The grid has actions: "View Details"
+
+## Feature: Contacts - Add
+
+### Summary
+The "Contacts - Add" feature allows authenticated users to manage contacts for the BCIERS system. The feature includes adding new contacts, pre-populating information for existing BCIERS users, and confirming successful contact additions.
+
+### Story
+**As an** authorized user with the `industry_user_admin` role,  
+**I want to** add new contacts,  
+**So that** I can efficiently manage the contact information associated with the system.
+
+### Expected Results
+- Users can add a new contact via the "Contacts" table.
+- Clicking "Add a new contact" opens a form for entering contact details.
+- If the contact is a BCIERS user, their information is pre-populated in the form.
+- After submitting the form, a confirmation message indicates that the contact has been successfully added.
+
+## Feature: Contacts - Edit
+
+### Summary
+The "Contacts - Edit" feature allows authenticated users to edit existing contact information. This feature includes navigating to a contact's details page, switching to editing mode, and confirming successful updates.
+
+### Story
+**As an** authorized user with the `industry_user_admin` role,  
+**I want to** edit the details of an existing contact,  
+**So that** I can keep the contact information up-to-date.
+
+### Expected Results
+- Users can view contact details by clicking on a contact row in the "Contacts" table.
+- Users can click "Edit" on the contact's details page, making the fields editable.
+- After making changes, users can submit the updated information.
+- A confirmation message is displayed, indicating that the contact has been successfully edited.
+
 
 ## Feature: Facilities - Add
 
@@ -85,7 +88,7 @@ The "Facilities - Edit" feature allows authenticated users to modify details of 
 **So that** I can update facility information as needed.
 
 ### Expected Results
-- On the facility page, users can click "View Details" for each facility row to navigate to the facility's details page.
+- On the facilities grid, users can click "View Details" for each facility row to navigate to the facility's details page.
 - On the facility details page, clicking "Edit" enables editing mode, making fields editable.
 - After making changes in editing mode, clicking "Submit" saves the changes and displays a confirmation message that the edits have been successfully made.
 

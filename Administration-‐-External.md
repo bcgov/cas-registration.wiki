@@ -24,7 +24,7 @@ The "Contacts - Add" feature allows authenticated users to manage contacts for t
 **So that** I can manage the contacts associated with the system.
 
 ### Expected Results
-- Users can add a new contact via the [Contacts grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-contacts---view).
+- Users can add a new contact via the [Contacts grid](https://github.com/bcgov/cas-registration/wiki/Administration-%E2%80%90-External#feature-contacts---view).
 - Clicking "Add Contact" directs to the form in edit-mode.
 - The form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7763-4690&t=i4vDacOUQzX8ejvl-4).
 - If the contact is a BCIERS user, their information is pre-populated in the form.
@@ -42,7 +42,7 @@ The "Contacts - View" feature allows authenticated users to view existing contac
 **So that** I can review the contact information.
 
 ### Expected Results
-- Users can view a contact via the [Contacts grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-contacts---view).
+- Users can view a contact via the [Contacts grid](https://github.com/bcgov/cas-registration/wiki/Administration-%E2%80%90-External#feature-contacts---view).
 - Clicking "View Details" directs to the form in read-mode.
 - The form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-6&t=i4vDacOUQzX8ejvl-4).
 
@@ -57,7 +57,7 @@ The "Contacts - Edit" feature allows authenticated users to edit existing contac
 **So that** I can keep the contact information up-to-date.
 
 ### Expected Results
-- Users can edit a contact via the [Contacts grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-contacts---view).
+- Users can edit a contact via the [Contacts grid](https://github.com/bcgov/cas-registration/wiki/Administration-%E2%80%90-External#feature-contacts---view).
 - Clicking "View Details" directs to the form in read-mode.
 - Clicking "Edit" enables editing mode.
 - Clicking "Submit" saves the changes and displays a confirmation message that the edits have been successful.

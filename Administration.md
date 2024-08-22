@@ -169,7 +169,7 @@ The "Operations - Operation - View" feature allows industry users to view detail
   - The Operation Details page displays detailed information about the selected operation as shown in the prototype.
 
 
-## Feature: Operator - Select an Operator
+## Feature: Operator - Select
 
 ### Summary
 The "Operator - Select an Operator" feature guides authenticated users through the process of selecting an operator within the administration dashboard. This ensures that users have correctly identified their operator so they can request access or proceed with other manage operator-related tasks.
@@ -192,10 +192,10 @@ The "Operator - Select an Operator" feature guides authenticated users through t
   - The user can request access or admin rights.
   - Upon submitting the request, the user sees a confirmation message, verifying that the request has been processed.
 
-## Feature: Operator - My Operator
+## Feature: Operator
 
 ### Summary
-The "Operator - My Operator" feature allows authenticated external users with the roles of `industry_user` or `industry_user_admin` to view and update their operator information. This includes the ability to edit existing details and provide new information as required during the registration process.
+The "Operator - View" feature allows authenticated external users with the roles of `industry_user` or `industry_user_admin` to view and update their operator information. This includes the ability to edit existing details and provide new information as required during the registration process.
 
 ### Story
 **As an** authorized user with the `industry_user` or `industry_user_admin` role,  

@@ -116,11 +116,11 @@ The "Facilities - Add" feature enables authenticated users to add new facilities
 ## Feature: Facilities - Facility - View
 
 ### Summary
-The "Facilities - Facility - View" feature allows industry users to view detailed information about a specific facility by clicking on the "View Details" link from the Facilities grid.
+The "Facilities - Facility - View" feature allows industry users to view detailed information about a specific facility.
 
 ### Story
-**As an** authorized user with the `industry_user` or `industry_user_admin` role,
-**I want to** view detailed information about a specific facility,
+**As an** authorized user with the `industry_user` or `industry_user_admin` role,  
+**I want to** view detailed information about a specific facility,  
 **So that** I can review the facility information.
 
 ### Expected Results
@@ -136,7 +136,7 @@ The "Facilities - Edit" feature allows authenticated users to modify details of 
 
 ### Story
 **As an** authorized user with the `industry_user` or `industry_user_admin` role,  
-**I want to** edit the details of my facility,  
+**I want to** edit the details of a specific facility,  
 **So that** I can update facility information as needed.
 
 ### Expected Results

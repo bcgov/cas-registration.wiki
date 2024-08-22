@@ -73,7 +73,7 @@ The "Facilities - View" feature allows authenticated users to view the facilitie
 **So that** I can access detailed information about each facility and manage them effectively.
 
 ### Expected Results
-- Users can view facilities via the [Operations grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-operations---view)
+- Users can view facilities via the [Operations grid](https://github.com/bcgov/cas-registration/wiki/Administration-%E2%80%90-External#feature-operations---view)
 - Clicking "View Facilities" directs to the [External Facilities grid](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-186&t=gPlMCffm6dxODiyZ-0).
 - The grid includes functionality for filtering and searching through the list.
 - The grid has actions: "Add Facility"; "View Details"
@@ -90,7 +90,7 @@ The "Facilities - Facility - Add" feature enables authenticated users to add new
 **So that** I can add new facilities to the system.
 
 ### Expected Results
-- Users can add a facility via the [Facilities grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-facilities---view).
+- Users can add a facility via the [Facilities grid](https://github.com/bcgov/cas-registration/wiki/Administration-%E2%80%90-External#feature-facilities---view).
 - Clicking "Add Facility" directs to the form in edit-mode for entering data.
 - The form displays as designed:
   - [SFO Facility Form](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/OBPS-App-Designs?node-id=8471-1763&t=M2WIeqIxVnQwNDxr-4)
@@ -108,7 +108,7 @@ The "Facilities - Facility - View" feature allows industry users to view detaile
 **So that** I can review the facility information.
 
 ### Expected Results
-- Users can view a facility via the [Facilities grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-facilities---view).
+- Users can view a facility via the [Facilities grid](https://github.com/bcgov/cas-registration/wiki/Administration-%E2%80%90-External#feature-facilities---view)
 - Clicking "View Details" directs to the form in read-mode.
 - Form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-494&t=i4vDacOUQzX8ejvl-4)
 
@@ -125,7 +125,7 @@ The "Facilities - Facility - Edit
 **So that** I can update facility information as needed.
 
 ### Expected Results
-- Users can view a facility via the [Facilities grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-facilities---view).
+- Users can view a facility via the [Facilities grid](https://github.com/bcgov/cas-registration/wiki/Administration-%E2%80%90-External#feature-facilities---view)
 - Clicking "View Details" directs to the form in read-mode.
 - Clicking "Edit" enables editing mode.
 - Clicking "Submit" saves the changes and displays a confirmation message that the edits have been successful.

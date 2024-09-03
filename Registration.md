@@ -6,6 +6,8 @@
 
 # Report an Event
 
+Per GGERR, all operators are expected to report to BCIERS any of the following events within 30 days of their occurrence.
+
 ## Closures, Temporary Shutdowns, & Restarts
 
 * can apply to either an entire operation or to one or more facilities within an operation. If multiple facilities are selected, they must all be within the same LFO

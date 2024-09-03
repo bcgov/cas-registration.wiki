@@ -21,3 +21,5 @@ Per GGERR, all operators are expected to report to BCIERS any of the following e
 * if operation is being transferred, the assigned BORO ID for the operation will also be transferred over to the receiving operator
 * guidance that IRC will be circulating to external users is that both operators involved in a transfer are expected to submit a transfer form (i.e., there will be 2 forms submitted for each transfer event)
 * operators submit transfer form to request the transfer of an entity. IRC staff review the data submitted in the forms, then fill out an additional form either confirming which facilities/operations are to be transferred, or "completing" (i.e., not transferring) the entities
+* if an entire LFO is being transferred to another operator, the external users only need to select the operation being transferred, not the individual facilities within the LFO
+* an operator is only permitted to have a maximum of 1 LFO, so if a facility is being transferred to another operator, the receiving operation can be inferred based on the operator receiving the facility

@@ -1,5 +1,9 @@
 # Register an Operation
 
+* a multi-step form has been created to guide external users through the registration process. Only operations that aren't yet fully registered will be listed as options from the operation dropdown. If an operator wants to update information about a registered operation, they must do so via the "Operations" tile in the Administration module
+* internal users do not need to "Approve" or "Decline" operation registrations, but they do need to issue BORO IDs and BCGHG IDs to registered operations (that don't already have one) by manually clicking buttons in the operation's registration form. (i.e., these numbers will not be automatically issued upon the external user's completion of the registration form, but will be auto-generated once the internal user reviews the registration form and confirms they want to issue a BORO ID and/or BCGHG ID to the operation)
+* an operation only needs to be registered once. If an operation is transferred to another operator, the operation will still be considered "registered" under the new operator
+
 # Report an Event
 
 ## Closures, Temporary Shutdowns, & Restarts

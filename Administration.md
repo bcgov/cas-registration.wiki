@@ -20,3 +20,7 @@ A "Contact" is a generic term for a person who works for an operator. They may o
 * Secondary Account Representative
 
 # User Access Requests
+
+* lists all external users associated with the relevant operator
+* users with the app role of "industry_admin" can manage user access levels, including declining an access request (so that the requestor has no permissions for the operator at all), assigning the role of "reporter" (has access to everything except User Access Requests), or the role of "admin" (has access to everything)
+* note that the roles assigned to a user are entirely separate from the roles assigned to a contact

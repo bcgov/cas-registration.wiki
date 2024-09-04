@@ -170,17 +170,17 @@ The "Operations - Operation - View" feature allows authenticated users to view i
 ## Feature: Operator - Select
 
 ### Summary
-The "Operator - Select" feature guides authenticated users through the process of selecting an operator within the system. This is a prerequisite to accessing and managing contact information for the operator.
+The "Operator - Select" feature guides authenticated users through the process of selecting an operator within the system. This is a prerequisite to accessing and .
 
 ### Story
-**As an** authenticated user with the `industry_user_admin` role,  
+**As an** authenticated user with the `industry_user` role,  
 **I want to** select an operator within the system,  
-**So that** I can proceed to manage contacts and operations for the selected operator.
+**So that** I can be approved to have access to the selected operator.
 
 ### Expected Results
 - Clicking "Select an Operator" dashboard tile directs to form in edit-mode.
 - Form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=15682-258&t=WndKz3L7DSBKHPBo-4).
-- Users are guided through the process of selecting an operator.
+- Users are guided through the process of selecting an operator, and requesting either operator access or operator administrative setup.
 
 ## Feature: Operator - View
 

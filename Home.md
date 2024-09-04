@@ -36,6 +36,11 @@ The `dashboard` feature provides navigation across different parts of the larger
 
 In anticipation of an early 2025 launch of Administration, Registration 2, and Reporting modules, below is our transition plan for the existing data and users from Registration 1:
 
+### Data Migrations before launch
+
+* facility data will be imported from SWRS into our production database
+* all operations that exist in prod (from Registration 1) will have their statuses converted to those used in Registration 2 (i.e., "Not Started" remains as-is, all others are changed to "Draft").
+
 ### Brand new external users (never signed in to Registration 1)
 
 * sign in for the first time using Business BCeID credentials

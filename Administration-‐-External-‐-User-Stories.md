@@ -167,7 +167,7 @@ The "Operations - Operation - View" feature allows authenticated users to view i
 - Clicking "View Details" directs to the form in read-mode.
 - Form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7763-4336&t=i4vDacOUQzX8ejvl-4)
 
-## Feature: Operator - Select
+## Feature: Operator - Select an Operator
 
 ### Summary
 The "Operator - Select" feature guides authenticated users through the process of selecting an operator within the system. This is a prerequisite to accessing and .
@@ -182,7 +182,7 @@ The "Operator - Select" feature guides authenticated users through the process o
 - Form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=15682-258&t=WndKz3L7DSBKHPBo-4).
 - Users are guided through the process of selecting an operator, and requesting either operator access or operator administrative setup.
 
-## Feature: Operator - View
+## Feature: Operator - My Operator
 
 ### Summary
 The "Operator - View" feature allows authenticated users with approved access to an operator to view and update their operator information.

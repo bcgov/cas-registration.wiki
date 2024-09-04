@@ -185,7 +185,7 @@ The "Operator - Select" feature guides authenticated users through the process o
 ## Feature: Operator - View
 
 ### Summary
-The "Operator - View" feature allows authenticated users to view and update their operator information.
+The "Operator - View" feature allows authenticated users with approved access to an operator to view and update their operator information.
 
 ### Story
 **As an** authorized user with the `industry_user` or `industry_user_admin` role,  

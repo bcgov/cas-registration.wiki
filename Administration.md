@@ -1,5 +1,13 @@
 # My Operator
 
+## Partner Company
+
+If an operator's business structure is a General Partnership, the operator can have 1 or multiple partners. For each partner company, the partner's CRA Business Number and BC Corporate Registry Number will be collected.
+
+## Parent Company
+
+An operator can have 0, 1, or multiple parent companies. The parent compan(y)/(ies) may or may not be located inside Canada. If the parent company is within Canada, the CRA Business Number must be collected. If the parent company is outside Canada, a more generic "Tax ID Number" should be collected, and the address field is a freeform text field rather than broken down into explicit fields for municipality, province, postal code, etc.
+
 # Operations
 
 # Contacts

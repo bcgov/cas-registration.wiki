@@ -4,6 +4,18 @@
 * internal users do not need to "Approve" or "Decline" operation registrations, but they do need to issue BORO IDs and BCGHG IDs to registered operations (that don't already have one) by manually clicking buttons in the operation's registration form. (i.e., these numbers will not be automatically issued upon the external user's completion of the registration form, but will be auto-generated once the internal user reviews the registration form and confirms they want to issue a BORO ID and/or BCGHG ID to the operation)
 * an operation only needs to be registered once. If an operation is transferred to another operator, the operation will still be considered "registered" under the new operator
 
+## Registration Purpose
+
+When registering an operation, external users must specify what category or "registration purpose" their operation falls under. The registration purpose selected determines some of the data fields shown later in the registration workflow.
+
+In the UI, a user will only be permitted to select exactly one option for registration purpose. However, in the BCIERS database multiple registration purposes will likely be applied, based on the diagram below.
+
+<img width="856" alt="Screenshot 2024-09-09 at 10 29 28 AM" src="https://github.com/user-attachments/assets/a05d20e8-258c-4bb3-81aa-bff237e23495">
+
+For example, an external user who registers their operation as a "New Entrant" will only see "New Entrant" under "Registration Purpose" in the Operation info page, but in the database, the operation in question will be categorized as all of "New Entrant", "OBPS Regulated", and "Reporting". An operation registered as an Electricity Import Operation ("EIO") will be categorized as both "EIO" and "Reporting" in the database. The intention of this is to simplify the registration process for external users who may not fully understand the different registration categories. 
+
+All operations categorized as "Reporting" operations will be expected to submit annual emissions reports.
+
 # Report an Event
 
 Per GGERR, all operators are expected to report to BCIERS any of the following events within 30 days of their occurrence.

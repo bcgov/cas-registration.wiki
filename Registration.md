@@ -16,6 +16,10 @@ For example, an external user who registers their operation as a "New Entrant" w
 
 All operations categorized as "Reporting" operations will be expected to submit annual emissions reports.
 
+### Electricity Import Operations (EIOs)
+
+Users who select "EIO" as their Registration Purpose will be shown a simplified version of the registration workflow that doesn't prompt them for Facility Information (to avoid confusion on the part of external users), since EIOs don't have facilities. However, when an EIO is registered, a facility for the operation will be created in the BCIERS database, largely using the operation's information. This is necessary because the Reporting module relies on facility information when constructing reporting forms.
+
 # Report an Event
 
 Per GGERR, all operators are expected to report to BCIERS any of the following events within 30 days of their occurrence.

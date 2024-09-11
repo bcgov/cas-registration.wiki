@@ -1,5 +1,8 @@
 # My Operator
 
+* only shown to external users, who can only be associated with one operator per user account
+* displays current data known about the operator
+
 ## Partner Company
 
 If an operator's business structure is a General Partnership, the operator can have 1 or multiple partners. For each partner company, the partner's CRA Business Number and BC Corporate Registry Number will be collected.

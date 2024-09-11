@@ -34,7 +34,7 @@ An operator can have 0, 1, or multiple parent companies. The parent compan(y)/(i
 ### BCGHG ID
 
 * granted to operations. An SFO will have one BCGHG ID in total. An LFO will have one BCGHG ID per facility, and an additional BCGHG ID for the operation as a whole.
-* see BCGHG ID below for further details
+* see [BCGHG ID](#bcghg-id) below for further details
 
 ### Facilities
 

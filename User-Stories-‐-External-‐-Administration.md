@@ -4,7 +4,7 @@
 The "Contacts - View" feature allows authenticated users to efficiently locate and manage contact information.
 
 ### Story
-**As an** authenticated user with the `industry_user` or `industry_user_admin` role,  
+**As an** authenticated user with `industry_user_admin` role, or `industry_user` role with access to an operator,  
 **I want to** view a contacts grid with a filterable and searchable list of contacts,  
 **So that** I can easily find and manage information.
 
@@ -21,7 +21,7 @@ The "Contacts - View" feature allows authenticated users to efficiently locate a
 The "Contacts - Contact - View" feature allows authenticated users to view information for a specific contact.
 
 ### Story
-**As an** authorized user with the `industry_user` or `industry_user_admin` role,  
+**As an** authorized user with `industry_user_admin` role, or `industry_user` role with access to an operator,  
 **I want to** view the details of an existing contact,  
 **So that** I can review the information.
 

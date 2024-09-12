@@ -37,7 +37,7 @@ The "Contacts - Contact - View" feature allows authenticated users to view infor
 The "Contacts - Contact - Add" feature allows authenticated users to add new contacts.
 
 ### Story
-**As an** authorized user with the `industry_user_admin` role,  
+**As an** authorized user with `industry_user_admin` role,  
 **I want to** add a new contact,  
 **So that** I can manage the contacts.
 
@@ -55,7 +55,7 @@ The "Contacts - Contact - Add" feature allows authenticated users to add new con
 The "Contacts - Contact - Edit" feature allows authenticated users to edit existing contact information.
 
 ### Story
-**As an** authorized user with the `industry_user_admin` role,  
+**As an** authorized user with `industry_user_admin` role,  
 **I want to** edit the details of an existing contact,  
 **So that** I can update the information as needed.
 
@@ -72,7 +72,7 @@ The "Contacts - Contact - Edit" feature allows authenticated users to edit exist
 The "Facilities - View" feature allows authenticated users to efficiently locate and manage facility information.
 
 ### Story
-**As an** authorized user with the `industry_user` or `industry_user_admin` role,  
+**As an** authorized user with `industry_user_admin` role, or `industry_user` role with access to an operator,  
 **I want to** view the facilities of an operation,  
 **So that** I can easily find and manage facilities.
 
@@ -90,7 +90,7 @@ The "Facilities - View" feature allows authenticated users to efficiently locate
 The "Facilities - Facility - View" feature allows authenticated users to view information for a specific facility.
 
 ### Story
-**As an** authorized user with the `industry_user` or `industry_user_admin` role,  
+**As an** authorized user with `industry_user_admin` role, or `industry_user` role with access to an operator,  
 **I want to** view the details of an existing facility,  
 **So that** I can review the information.
 
@@ -106,7 +106,7 @@ The "Facilities - Facility - View" feature allows authenticated users to view in
 The "Facilities - Facility - Add" feature allows authenticated users to add new facilities.
 
 ### Story
-**As an** authorized user with the `industry_user` or `industry_user_admin` role,  
+**As an** authorized user with `industry_user_admin` role,  
 **I want to** add a new facility,  
 **So that** I can manage facilities.
 
@@ -124,7 +124,7 @@ The "Facilities - Facility - Edit" feature allows authenticated users to edit ex
 
 
 ### Story
-**As an** authorized user with the `industry_user` or `industry_user_admin` role,  
+**As an** authorized user with `industry_user` or `industry_user_admin` role,  
 **I want to** edit the details of an existing facility,  
 **So that** I can update the information as needed.
 
@@ -142,7 +142,7 @@ The "Facilities - Facility - Edit" feature allows authenticated users to edit ex
 The "Operations - View" feature allows authenticated users to efficiently locate and manage operation information.
 
 ### Story
-**As an** authorized user with the `industry_user` or `industry_user_admin` role,  
+**As an** authorized user with `industry_user` or `industry_user_admin` role,  
 **I want to** view the operations associated with my operator,  
 **So that** I can easily find and manage operations.
 
@@ -158,7 +158,7 @@ The "Operations - View" feature allows authenticated users to efficiently locate
 The "Operations - Operation - View" feature allows authenticated users to view information for a specific operation.
 
 ### Story
-**As an** authorized user with the `industry_user` or `industry_user_admin` role,  
+**As an** authorized user with `industry_user` or `industry_user_admin` role,  
 **I want to** view the details of an existing operation,  
 **So that** I can review the information.
 
@@ -173,7 +173,7 @@ The "Operations - Operation - View" feature allows authenticated users to view i
 The "Operator - Select" feature guides authenticated users through the process of selecting an operator within the system. This is a prerequisite to accessing and requesting access to the selected operator.
 
 ### Story
-**As an** authenticated user with the `industry_user` role,  
+**As an** authenticated user with `industry_user` role,  
 **I want to** select an existing operator,  
 **So that** I can be approved to have access to the selected operator.
 
@@ -188,7 +188,7 @@ The "Operator - Select" feature guides authenticated users through the process o
 The "Operator - View" feature allows authenticated users with approved access to an operator to view and update their operator information.
 
 ### Story
-**As an** authorized user with the `industry_user` or `industry_user_admin` role,  
+**As an** authorized user with `industry_user` or `industry_user_admin` role,  
 **I want to** view the details of my operator,  
 **So that** I can review the information.
 

@@ -106,7 +106,7 @@ The "Facilities - Facility - View" feature allows authenticated users to view in
 The "Facilities - Facility - Add" feature allows authenticated users to add new facilities.
 
 ### Story
-**As an** authorized user with `industry_user_admin` role,  
+**As an** authorized user with `industry_user_admin` role, or `industry_user` role with access to an operator,  
 **I want to** add a new facility,  
 **So that** I can manage facilities.
 
@@ -124,7 +124,7 @@ The "Facilities - Facility - Edit" feature allows authenticated users to edit ex
 
 
 ### Story
-**As an** authorized user with `industry_user_admin` role,  
+**As an** authorized user with `industry_user_admin` role, or `industry_user` role with access to an operator,  
 **I want to** edit the details of an existing facility,  
 **So that** I can update the information as needed.
 

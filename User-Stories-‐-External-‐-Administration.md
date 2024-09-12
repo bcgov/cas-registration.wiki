@@ -124,7 +124,7 @@ The "Facilities - Facility - Edit" feature allows authenticated users to edit ex
 
 
 ### Story
-**As an** authorized user with `industry_user` or `industry_user_admin` role,  
+**As an** authorized user with `industry_user_admin` role,  
 **I want to** edit the details of an existing facility,  
 **So that** I can update the information as needed.
 
@@ -142,7 +142,7 @@ The "Facilities - Facility - Edit" feature allows authenticated users to edit ex
 The "Operations - View" feature allows authenticated users to efficiently locate and manage operation information.
 
 ### Story
-**As an** authorized user with `industry_user` or `industry_user_admin` role,  
+**As an** authorized user with `industry_user_admin` role, or `industry_user` role with access to an operator,  
 **I want to** view the operations associated with my operator,  
 **So that** I can easily find and manage operations.
 
@@ -158,7 +158,7 @@ The "Operations - View" feature allows authenticated users to efficiently locate
 The "Operations - Operation - View" feature allows authenticated users to view information for a specific operation.
 
 ### Story
-**As an** authorized user with `industry_user` or `industry_user_admin` role,  
+**As an** authorized user with`industry_user_admin` role, or `industry_user` role with access to an operator,  
 **I want to** view the details of an existing operation,  
 **So that** I can review the information.
 
@@ -188,7 +188,7 @@ The "Operator - Select" feature guides authenticated users through the process o
 The "Operator - View" feature allows authenticated users with approved access to an operator to view and update their operator information.
 
 ### Story
-**As an** authorized user with `industry_user` or `industry_user_admin` role,  
+**As an** authorized user with `industry_user_admin` role, or `industry_user` role with access to an operator,  
 **I want to** view the details of my operator,  
 **So that** I can review the information.
 

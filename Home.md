@@ -16,7 +16,8 @@ In anticipation of an early 2025 launch of Administration, Registration 2, and R
     * if selecting from an existing operator, user will either request access from the operator's current admin user (if one exists), or request admin access as "prime admin" (IRC to review these access requests)
     * if creating a new operator, user supplies operator data. Upon completion of form, user is automatically made "prime admin" of the operator (no review required from IRC)
 * all tiles in main dashboard will be visible, only Administration and Registration tiles will be clickable
-* user will be prompted to register their operation by creating a new operation
+* if a new operator was created, the user will be prompted to register their operation/s by creating a new operation
+* if the user has joined an existing operator, they will have the choice of creating a new operation or completing the registration form for an existing (unregistered) operation tied to their operator
 * continue to _Registration_ subsection
 
 ### External users who have previously signed in to Registration 1

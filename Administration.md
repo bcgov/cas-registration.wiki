@@ -13,8 +13,8 @@ An operator can have 0, 1, or multiple parent companies. The parent compan(y)/(i
 
 # Operations
 
-* an operator can have a maximum of 1 Linear Facility Operation (LFO) assigned to them
-* an operator can have 0-many Single Facility Operations (SFOs) assigned to them
+* an operator can have a maximum of 1 Linear Facility Operation (LFO) assigned to them. They may have zero LFOs
+* an operator can have 1 or more Single Facility Operations (SFOs) assigned to them, or they may have zero SFOs
 
 ### Operation Status
 

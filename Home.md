@@ -6,6 +6,7 @@ In anticipation of an early 2025 launch of Administration, Registration 2, and R
 
 * facility data will be imported from SWRS into our production database
 * all operations that exist in prod (from Registration 1) will have their statuses converted to those used in Registration 2 (i.e., "Not Started" remains as-is, all others are changed to "Draft").
+* BORO IDs that were issued to operations as part of Registration 1 will still be valid for those operations when Registration 2 launches. However, even operations that already BORO IDs from Registration 1 will be required (by GGERR) to complete the registration workflow
 
 ### Brand new external users (never signed in to Registration 1)
 

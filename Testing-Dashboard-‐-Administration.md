@@ -12,9 +12,9 @@ The **BCIERS Administration** module provides the industrial operators the abili
 ### 🗒️ **Background**
 On April 1, 2024, the OBPS came into force as a British Columbia (BC) emissions pricing system shifting the way the province prices greenhouse gas emissions for industrial operations from a pure tax to an output-based form to meet standards set by the national emissions pricing system. 
 
-The BC OBPS aims to reduce industrial emissions using a performance-based system.  It provides an annual facility specific emissions limit target for large emitters that becomes more stringent over time. Large emitters who are able to reduce their emissions below an annual facility specific limit will be able earn credits that can be sold or saved for future use. Large emitters who exceed their facility specific limits must either buy credits or make a direct payment at the prevailing price per tonne on “excess” emissions. 
+The BC OBPS applies to industrial operators that produce regulated industrial products under the Greenhouse Gas Emission Reporting Regulation (GGIRCA) and that emit greater than or equal to 10,000 tCO2e per year, or industrial operators that opt-in to the BC OBPS.
 
-The BC OBPS applies to industrial operators that produce regulated industrial products under the Greenhouse Gas Emission Reporting Regulation (GGIRCA) and that emit greater than or equal to 10,000 tCO2e per year, or industrial operators that opt-in to the BC OBPS. 
+The BC OBPS aims to reduce industrial emissions using a performance-based system.  Large emitters who are able to reduce their emissions below an annual facility specific limit will be able earn credits that can be sold or saved for future use. Large emitters who exceed their facility specific limits must either buy credits or make a direct payment at the prevailing price per tonne on “excess” emissions. 
  
 Industrial operators participating in the BC OBPS manage information of their operator, operations, facilities, and contacts, registering their operations for purposes of reporting and compliance, and track and manage credits and payments using the BCIERS application.
 

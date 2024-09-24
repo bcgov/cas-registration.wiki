@@ -5,7 +5,8 @@
 ## 🗂️ **Introduction**  
 **What is the project all about?**  
 
-The B.C Industrial Reporting Emissions System (BCIERS) application facilitates industrial operators participating in the the Output-Based Pricing System (OBPS) to manage information of the operator, operations, facilities, and contacts, to register operations for purposes of reporting and compliance, and to track and manage credits and payments. 
+The B.C Industrial Reporting Emissions System (BCIERS) application facilitates industrial operators participating in the the Output-Based Pricing System (OBPS) to manage information of the operator, operations, facilities, and contacts, to register operations for purposes of reporting and compliance, and to track and manage credits and payments.
+
 The **BCIERS Registration** app provides the operation registration process and management of operation event changes for industrial operators that have a BCeID to obtain a BC OBPS Regulated Operation ID (BORO ID) and to comply to reporting and verification obligations.  
 
 ## 🗒️ **Background**

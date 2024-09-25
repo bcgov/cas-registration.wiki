@@ -184,6 +184,8 @@ The "Operations -Operation - Edit" feature allows authenticated users to edit a 
 - Users can view an operation via the [Operations grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-operations---view)
 - Clicking "View Details" directs to the form in read-mode.
 - Form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7763-4336&t=i4vDacOUQzX8ejvl-4)
+- Clicking "Edit" enables editing mode.
+- Clicking "Submit" saves the changes and displays a confirmation message.
 
 
 ## Feature: Operator - Select an Operator

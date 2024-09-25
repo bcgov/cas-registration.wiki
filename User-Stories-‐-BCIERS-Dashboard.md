@@ -9,7 +9,7 @@ Industrial operators participating in the BC OBPS manage information of their op
 
 ## Onboarding
 
-The `onboarding` feature includes information about the B.C. Industrial Emissions Reporting System (BCIERS), a web application for industrial operators to participate in the B.C. Output-Based Pricing System (B.C. OBPS).  Onboarding leads users to the Keycloak login process for users authentication ensuring only authenticated, authorized users can proceed to the BCIERS applications.
+The `onboarding` feature includes information about the B.C. Industrial Emissions Reporting System (BCIERS), a web application for industrial operators to participate in the B.C. Output-Based Pricing System (B.C. OBPS).  Onboarding leads users with a `BCeID` to the Keycloak login process for users authentication ensuring only authenticated, authorized users can proceed to the BCIERS applications.
 
 
 ## Dashboard

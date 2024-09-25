@@ -150,7 +150,7 @@ The "Operations - View" feature allows authenticated users to efficiently locate
 - Clicking "Operations" dashboard tile directs to the operations grid.
 - The gird displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7861-688&t=CVbIoidgkkfqc1l0-0).
 - The grid includes functionality for filtering and searching through the list.
-- The grid has action columns: "View Facilities" and "View Operation Information."
+- The grid has action columns: "View Facilities" and "View Operation Information".
 
 ## Feature: Operations - Operation - View
 
@@ -173,7 +173,7 @@ The "Operations - Operation - View" feature allows authenticated users to view i
 The "Operator - Select" feature guides authenticated users through the process of selecting an operator within the system. This is a prerequisite to accessing and requesting access to the selected operator.
 
 ### Story
-**As an** authenticated user with `industry_user` role, without access to an operator.  
+**As an** authenticated user with `industry_user` role, without access to an operator,
 **I want to** select an existing operator,  
 **So that** I can be approved to have access to the selected operator.
 
@@ -189,15 +189,16 @@ The "Operator - Select" feature guides authenticated users through the process o
 The "Add Operator" feature
 
 ### Story
-**As an** authenticated user with `industry_user` role, without access to an operator. 
+**As an** authenticated user with `industry_user` role, without access to an operator,
 **I want to** add an operator,  
 **So that** I can be an `admin` for an "Approved" operator.
 
 ### Expected Results
-- Clicking "Select an Operator" dashboard tile directs to the form
-- Form displays link `Add Operator`
-- Clicking link `Add Operator` directs to the `Operator` form
-- Completing and submitting the `Operator` form creates a new approved `Operator` with the user assigned as `admin`
+- Clicking "Select an Operator" dashboard tile directs to the form.
+- Form displays link `Add Operator`.
+- Clicking link `Add Operator` directs to the `Operator` form.
+- Form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=15414-4601&t=WndKz3L7DSBKHPBo-4)
+- Completing and submitting the `Operator` form creates a new approved `Operator` with the user assigned as `admin`.
 
 
 ## Feature: Operator - My Operator

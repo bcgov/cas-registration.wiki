@@ -170,10 +170,10 @@ The "Operations - Operation - View" feature allows authenticated users to view i
 - Clicking "Edit" enables editing mode.
 - Clicking "Submit" saves the changes and displays a confirmation message.
 
-## Feature: Operations -Operation - Edit
+## Feature: Operations - Operation - Edit
 
 ### Summary
-The "Operations -Operation - Edit" feature allows authenticated users to edit a registered operation's information.
+The "Operations - Operation - Edit" feature allows authenticated users to edit a registered operation's information.
 
 ### Story
 **As an** authorized user with `industry_user_admin` role, or `industry_user` role with access to an operator,  

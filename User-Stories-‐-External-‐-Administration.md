@@ -46,7 +46,7 @@ The "Contacts - Contact - Add" feature allows authenticated users to add new con
 - Clicking "Add Contact" directs to the form in edit-mode.
 - The form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7763-4690&t=i4vDacOUQzX8ejvl-4).
 - If the contact is a BCIERS user, their information is pre-populated in the form.
-- Clicking "Submit" confirmation message indicates that the contact has been successfully added.
+- Completing fields and clicking "Submit" saves the changes and displays a confirmation message.
 
 
 ## Feature: Contacts - Contact - Edit
@@ -64,7 +64,7 @@ The "Contacts - Contact - Edit" feature allows authenticated users to edit exist
 - Clicking "View Details" directs to the form in read-mode.
 - The form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-6&t=i4vDacOUQzX8ejvl-4).
 - Clicking "Edit" enables editing mode.
-- Clicking "Submit" saves the changes and displays a confirmation message that the edits have been successful.
+- Clicking "Submit" saves the changes and displays a confirmation message.
 
 ## Feature: Facilities - View
 
@@ -116,6 +116,7 @@ The "Facilities - Facility - Add" feature allows authenticated users to add new 
 - The form displays as designed:
   - [SFO Facility Form](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/OBPS-App-Designs?node-id=8471-1763&t=M2WIeqIxVnQwNDxr-4)
   - [LFO Facility Form](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/OBPS-App-Designs?node-id=9731-1223&t=M2WIeqIxVnQwNDxr-4)
+- Completing fields and clicking "Submit" saves the changes and displays a confirmation message.
 
 ## Feature: Facilities - Facility - Edit
 
@@ -134,7 +135,7 @@ The "Facilities - Facility - Edit" feature allows authenticated users to edit ex
 - Clicking "View Details" directs to the form in read-mode.
 - Form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7817-494&t=i4vDacOUQzX8ejvl-4)
 - Clicking "Edit" enables editing mode.
-- Clicking "Submit" saves the changes and displays a confirmation message that the edits have been successful.
+- Clicking "Submit" saves the changes and displays a confirmation message.
 
 ## Feature: Operations - View
 
@@ -166,6 +167,24 @@ The "Operations - Operation - View" feature allows authenticated users to view i
 - Users can view an operation via the [Operations grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-operations---view)
 - Clicking "View Details" directs to the form in read-mode.
 - Form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7763-4336&t=i4vDacOUQzX8ejvl-4)
+- Clicking "Edit" enables editing mode.
+- Clicking "Submit" saves the changes and displays a confirmation message.
+
+## Feature: Operations -Operation - Edit
+
+### Summary
+The "Operations -Operation - Edit" feature allows authenticated users to edit a registered operation's information.
+
+### Story
+**As an** authorized user with `industry_user_admin` role, or `industry_user` role with access to an operator,  
+**I want to** edit the details of a registered operation,  
+**So that** I can update the information as needed.
+
+### Expected Results
+- Users can view an operation via the [Operations grid](https://github.com/bcgov/cas-registration/wiki/Administration#feature-operations---view)
+- Clicking "View Details" directs to the form in read-mode.
+- Form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7763-4336&t=i4vDacOUQzX8ejvl-4)
+
 
 ## Feature: Operator - Select an Operator
 
@@ -198,7 +217,7 @@ The "Add Operator" feature
 - Form displays link `Add Operator`.
 - Clicking link `Add Operator` directs to the `Operator` form.
 - Form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=15414-4601&t=WndKz3L7DSBKHPBo-4)
-- Completing and submitting the `Operator` form creates a new approved `Operator` with the user assigned as `admin`.
+- Completing fields and clicking "Submit" saves the changes, creates a new approved `Operator` with the user assigned as `admin` and displays a confirmation message.
 
 
 ## Feature: Operator - My Operator

@@ -1,7 +1,7 @@
-## Feature: Registration - Access
+## Feature: COAM - Access
 
 ### Summary
-The "Registration- Access" feature allows authorized users to enter the Registration section of the BCIERS application.
+The "COAM- Access" feature allows authorized users to enter the Registration section of the BCIERS application.
 
 ### Story
 **As an** authenticated user with role `industry_user`, `industry_user_admin`,  
@@ -10,5 +10,5 @@ The "Registration- Access" feature allows authorized users to enter the Registra
 
 
 ### Expected Results
-- From BCIERS dashboard, clicking the "Registration" tile, or links in the tile, directs to the Registration application.
+- From BCIERS dashboard, clicking the "COAM" tile, or links in the tile, directs to the COAM application.
 

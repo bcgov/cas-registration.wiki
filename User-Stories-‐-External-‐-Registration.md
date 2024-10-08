@@ -12,3 +12,60 @@ The "Registration- Access" feature allows authorized users to enter the Registra
 ### Expected Results
 - From BCIERS dashboard, clicking the "Registration" tile, or links in the tile, directs to the Registration application.
 
+
+## Feature: Register Operation - Operation Information
+
+
+### Summary
+
+
+### Story
+
+
+### Expected Results
+
+
+## Feature: Register Operation - Facility Information
+
+### Summary
+
+
+### Story
+
+
+### Expected Results
+
+
+## Feature: Register Operation - Operation Representative
+
+### Summary
+
+
+### Story
+
+
+### Expected Results
+
+
+## Feature: Register Operation - Submission
+
+### Summary
+
+
+### Story
+
+
+### Expected Results
+
+
+
+
+
+
+
+
+
+
+
+Operation Information\Opted-in Operation
+Registration Purpose\Electricity Import Operation

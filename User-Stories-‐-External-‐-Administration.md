@@ -1,3 +1,17 @@
+## Feature: Administration - Access
+
+### Summary
+The "Administration - Access" feature allows authorized users to enter the Administration section of the BCIERS dashboard.
+
+### Story
+**As an** authenticated user with role `industry_user`,  `industry_user_admin` 
+**I want to** access the Administration section via a BCIERS dashboard tile,  
+**So that** I can manage administrative tasks related to the operators, operations, facilities, contacts, and access request.
+
+### Expected Results
+- From BCIERS dashboard, clicking the "Administration" tile, or links in the tile, directs to the Administration application.
+
+
 ## Feature: Contacts - View
 
 ### Summary

@@ -5,8 +5,8 @@ The "COAM- Access" feature allows authorized users to enter the Registration sec
 
 ### Story
 **As an** authenticated user with role `industry_user`, `industry_user_admin`,  
-**I want to** access the Registration section via a BCIERS dashboard tile,  
-**So that** I can manage registration tasks related to registration of operations.
+**I want to** access the COAM section via a BCIERS dashboard tile,  
+**So that** I can manage COAM functionalities
 
 
 ### Expected Results

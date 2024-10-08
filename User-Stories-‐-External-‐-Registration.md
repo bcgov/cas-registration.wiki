@@ -58,14 +58,6 @@ The "Registration- Access" feature allows authorized users to enter the Registra
 ### Expected Results
 
 
-
-
-
-
-
-
-
-
-
-Operation Information\Opted-in Operation
-Registration Purpose\Electricity Import Operation
+TBD:
+- Operation Information\Opted-in Operation
+- Registration Purpose\Electricity Import Operation

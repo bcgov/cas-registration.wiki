@@ -1,16 +1,14 @@
-## Feature: Contacts - View
+## Feature: Registration - Access
 
 ### Summary
-The "Contacts - View" feature allows authenticated users to efficiently locate and manage contact information.
+The "Registration- Access" feature allows authorized users to enter the Registration section of the BCIERS application.
 
 ### Story
-**As an** authenticated user with `industry_user_admin` role, or `industry_user` role with access to an operator,  
-**I want to** view a contacts grid with a filterable and searchable list of contacts,  
-**So that** I can easily find and manage information.
+**As an** authenticated user with role `industry_user`, `industry_user_admin`,  
+**I want to** access the Registration section via a BCIERS dashboard tile,  
+**So that** I can manage registration tasks related to registration of operations.
+
 
 ### Expected Results
-- Clicking "Contacts" dashboard tile directs to the contacts grid.
-- The grid displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=7763-4553&t=BzpzehtiXCvsBSWE-4).
-- The grid includes functionality for filtering and searching through the list.
-- The grid has actions: "Add Contact"; "View Details"
+- From BCIERS dashboard, clicking the "Registration" tile, or links in the tile, directs to the Registration application.
 

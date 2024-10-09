@@ -16,7 +16,7 @@ The "Registration- Access" feature allows authorized users to enter the Registra
 ## Feature: Register Operation - Operation Information
 
 ### Summary
-The "Register Operation - Operation Information" feature allows authenticated users to managing operation selection or input operation information for the process of registering an operation.
+The "Register Operation - Operation Information" feature allows authenticated users to manage operation selection, or operation input information for the process of registering an operation.
 
 
 ### Story

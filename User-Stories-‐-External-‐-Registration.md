@@ -45,11 +45,11 @@ The "Register Operation - Operation Information" feature allows authenticated us
 ## Feature: Register Operation - Facility Information
 
 ### Summary
-The " Register Operation - Facility Information" feature allows authenticated users to manage operation facility information for the process of registering an operation.  Single facility operations, SFO, manage a single facility's information.  Linear facility operation, LFO, can manage multiple facilities' information.
+The "Register Operation - Facility Information" feature allows authenticated users to manage operation facility information for the process of registering an operation.  Single facility operations, SFO, manage a single facility's information.  Linear facility operation, LFO, can manage multiple facilities' information.
 
 ### Story for SFO
 
-**As a** authenticated user with role `industry_user`, `industry_user_admin` on the Facility Information page for an SFO operation,  
+**As an** authenticated user with role `industry_user`, `industry_user_admin` on the Facility Information page for an SFO operation,  
 **I want to** see a a form with my facility information,  
 **So that** I can manage the facility information.
 

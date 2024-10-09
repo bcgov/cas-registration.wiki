@@ -28,9 +28,11 @@ The "Register Operation - Operation Information" feature allows authenticated us
 **I want to** see the operation information for the selected operation,  
 **So that** I can review and edit the operation details for the selected operation to be registered.
 
-**As a** user who has NOT selected an operation from the dropdown,
+
+**As a** user who has NOT selected an operation from the dropdown,  
 **I want to** enter operation information in the operation information form,  
 **So that** I can fill in the operation details for a new operation to be registered.
+
 
 ### Expected Results
 - User can select, or input operation information.
@@ -46,10 +48,10 @@ The "Register Operation - Operation Information" feature allows authenticated us
 The " Register Operation - Facility Information" feature allows authenticated users to manage operation facility information for the process of registering an operation.  Single facility operations, SFO, manage a single facility's information.  Linear facility operation, LFO, can manage multiple facilities' information.
 
 ### Story for SFO
-**As a** authenticated user with role `industry_user`, `industry_user_admin` on the Facility Information page for an FFO operation,
-**I want to** see a a form with my facility information, 
-**So that** I can manage the facility information.  
 
+**As a** authenticated user with role `industry_user`, `industry_user_admin` on the Facility Information page for an SFO operation,  
+**I want to** see a a form with my facility information,  
+**So that** I can manage the facility information.
 
 ### Expected Results
 - User can view facility form with pre-populated values for fields: "Facility Name":"Facility Type"
@@ -58,22 +60,25 @@ The " Register Operation - Facility Information" feature allows authenticated us
 
 
 ### Story for LFO
-**As a** authenticated user with role `industry_user`, `industry_user_admin` on the Facility Information page for an LFO operation,
-**I want to** see a table listing all my LFO facilities,  
-**So that** I can manage and view existing facility information.  
-- If no facilities have been added, I want to see an empty state message: "No facilities to show, add a facility."
 
-**As a** user on the Facility Information page for an LFO operation,
-**I want to** click "Add Facility,"  
+**As an** authenticated user with role `industry_user`, `industry_user_admin` on the Facility Information page for an LFO operation,  
+**I want to** see a table listing all my LFO facilities,  
+**So that** I can manage and view existing facility information.
+
+
+**As a** user on the Facility Information page for an LFO operation,  
+**I want to** click "Add Facility" button,  
 **So that** I can access the form to add a new facility.
 
-**As a** user who sees a table listing all my LFO facilities,
-**I want to** click "View Details" on a facility row,  ,  
+
+**As a** user who sees a table listing all my LFO facilities,  
+**I want to** click "View Details" on a facility row,  
 **So that** I can review the information for that facility.
 
 
 ### Expected Results
 - User can view existing facilities for the LFO.
+- If there are no existing facilities message displays: "No facilities to show, add a facility."
 - User can add facility information to the LFO.
 - Clicking "Save and Continue", without completing the required fields for a new facility, triggers form validation errors.
 - Clicking "Save and Continue", with completed required fields, saves information and directs user to feature "Register Operation - Operation Representative"

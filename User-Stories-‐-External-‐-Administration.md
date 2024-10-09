@@ -267,5 +267,8 @@ The "Users and Access Requests - View" feature allows authenticated users to loc
 ### Expected Results
 - Clicking "Users and User Access" dashboard tile directs to the users and user access grid.
 - The grid displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=18084-6815&t=eSq3JnHjljdh4HX0-4)
-- The grid includes functionality for filtering and searching through the list.
-- The grid has column actions: "User Role":"Approve":"Decline"
+- The grid has column cell actions: "User Role":"Approve":"Decline"
+- For requests with status "Pending" column cell actions allow:
+   - "User Role" - can set role to: "Admin":"Reporter"
+   -"Approve" - sets request status: "Approved"
+   -"Decline" - sets request status: "Declined"

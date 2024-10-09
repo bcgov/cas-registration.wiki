@@ -14,7 +14,7 @@ The "Registration- Access" feature allows authorized users to enter the Registra
 
 
 ## Feature: Register Operation - Operation Information
-
+The "Register Operation - Operation Information" feature allows authenticated users to managing operation selection or input operation information for the process of registering an operation.
 
 ### Summary
 
@@ -32,9 +32,12 @@ The "Registration- Access" feature allows authorized users to enter the Registra
 **I want to** enter operation information in the operation information form,  
 **So that** I can fill in the details for a new operation to be registered.
 
-
-
 ### Expected Results
+- Users can select or input operation information.
+- Operation information form has required fields, distinguished by apppended "*" character.
+- Field `The purpose of this registration is to register as a:` conditionally triggers required field `Regulated Product Name(s)*` based on value NOT in: "Electricity Import Operation": "Potential Reporting Operation"
+- Clicking "Save and Continue", without completing the required fields, triggers form validation errors.
+- Clicking "Save and Continue", with completed required fields, saves information and directs user to feature "Register Operation - Facility Information"
 
 
 ## Feature: Register Operation - Facility Information

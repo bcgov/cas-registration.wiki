@@ -36,6 +36,7 @@ The "Register Operation - Operation Information" feature allows authenticated us
 
 ### Expected Results
 - User is directed to "Register Operation - Operation Information" feature from BCIERS dashboard "Register an Operation" link or Registration dashboard "Register an Operation" tile.
+- Operation information form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=13340-2186&m=dev&t=NI9Z4bjk0RMG6DoE-1)
 - User can select, or input operation information.
 - Operation information form has required fields, distinguished by an appended "*" character.
 - Field "The purpose of this registration is to register as a*:" conditionally triggers required field "Regulated Product Name(s)*" based on purpose value NOT in: "Electricity Import Operation": "Potential Reporting Operation".
@@ -56,9 +57,13 @@ The "Register Operation - Facility Information" feature allows authenticated use
 
 ### Expected Results
 - User is directed to "Register Operation - Facility Information" from "Register Operation - Operation Information" button "Save and Continue".
+- Facility information form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=13340-2186&m=dev&t=NI9Z4bjk0RMG6DoE-1)
 - User can view facility form with pre-populated values for fields: "Facility Name":"Facility Type".
 - Clicking "Save and Continue", without completing the required fields for a new facility, triggers form validation errors.
-- Clicking "Save and Continue", with completed required fields, saves information and directs user to feature "Register Operation - Operation Representative".
+- Clicking "Save and Continue", with completed required fields, saves information and directs user depending on the purpose of the registration:
+   - "Opted-in Operation" purpose user is directed to "Register Operation - Opt-in Application"
+   - "New Entrant Operation" purpose user is directed to "Register Operation - New Entrant Application"
+   - For other purpose options, user is directed to  "Register Operation - Operation Representative".
 
 
 ### Story for LFO
@@ -80,17 +85,42 @@ The "Register Operation - Facility Information" feature allows authenticated use
 
 ### Expected Results
 - User is directed to "Register Operation - Facility Information" from "Register Operation - Operation Information" button "Save and Continue".
+- Facility information form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=13340-2186&m=dev&t=NI9Z4bjk0RMG6DoE-1)
 - User can view existing facilities for the LFO.
 - If there are no existing facilities message displays: "No facilities to show, add a facility".
 - User can add facility information to the LFO.
 - Clicking "Save and Continue", without completing the required fields for a new facility, triggers form validation errors.
-- Clicking "Save and Continue", with completed required fields, saves information and directs user to feature "Register Operation - Operation Representative".
+- Clicking "Save and Continue", with completed required fields, saves information and directs user depending on the purpose of the registration:
+   - "Opted-in Operation" purpose user is directed to "Register Operation - Opt-in Application"
+   - "New Entrant Operation" purpose user is directed to "Register Operation - New Entrant Application"
+   - For other purpose options, user is directed to  "Register Operation - Operation Representative".
 
+## Feature: Register Operation - Opt-in Application
+
+### Summary
+The "Register Operation - Opt-in Application" feature is for registering operations with purpose of the registration being "New Entrant Operation", 
+
+### Story
+**As an** authenticated user with role `industry_user`, `industry_user_admin` on the Opt-in Application page for an operation with "Opted-in Operation" as the purpose of registration,  
+**I want to** see an opt-in application form,  
+**So that** I can .
+
+### Expected Results
+-  Opt-in Application form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=13340-2186&m=dev&t=NI9Z4bjk0RMG6DoE-1)
+- Clicking "Save and Continue", without completing the required fields for a new facility, triggers form validation errors.
 
 ## Feature: Register Operation - Operation Representative
 
 ### Summary
+Given that I am on the Operation Representative page,
+When I click on the Operation Representative dropdown,
+Then I see a list of operation representatives
 
+Given that a contact is selected,
+display the Contact form of the selected contact for review.
+
+Given that a new contact is added,
+display the empty Contact form to be filled out.
 
 ### Story
 **As an** ,  

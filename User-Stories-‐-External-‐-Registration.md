@@ -59,7 +59,7 @@ The "Register Operation - Facility Information" feature allows authenticated use
 - User is directed to "Register Operation - Facility Information" from "Register Operation - Operation Information" button "Save and Continue".
 - Facility information form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=13340-2186&m=dev&t=NI9Z4bjk0RMG6DoE-1)
 - User can view facility form with pre-populated values for fields: "Facility Name":"Facility Type".
-- Clicking "Save and Continue", without completing the required fields for a new facility, triggers form validation errors.
+- Clicking "Save and Continue", without completing the required fields, triggers form validation errors.
 - Clicking "Save and Continue", with completed required fields, saves information and directs user depending on the purpose of the registration:
    - "Opted-in Operation" purpose user is directed to "Register Operation - Opt-in Application"
    - "New Entrant Operation" purpose user is directed to "Register Operation - New Entrant Application"
@@ -89,7 +89,7 @@ The "Register Operation - Facility Information" feature allows authenticated use
 - User can view existing facilities for the LFO.
 - If there are no existing facilities message displays: "No facilities to show, add a facility".
 - User can add facility information to the LFO.
-- Clicking "Save and Continue", without completing the required fields for a new facility, triggers form validation errors.
+- Clicking "Save and Continue", without completing the required fields, triggers form validation errors.
 - Clicking "Save and Continue", with completed required fields, saves information and directs user depending on the purpose of the registration:
    - "Opted-in Operation" purpose user is directed to "Register Operation - Opt-in Application"
    - "New Entrant Operation" purpose user is directed to "Register Operation - New Entrant Application"
@@ -107,7 +107,7 @@ The "Register Operation - Opt-in Application" feature is for registering operati
 
 ### Expected Results
 -  Opt-in Application form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=13340-2186&m=dev&t=NI9Z4bjk0RMG6DoE-1)
-- Clicking "Save and Continue", without completing the required fields for a new facility, triggers form validation errors.
+- Clicking "Save and Continue", without completing the required fields, triggers form validation errors.
 - Clicking "Save and Continue", with completed required fields, directs user to "Register Operation - Operation Representative"
 
 ## Feature: Register Operation - New Entrant Application
@@ -122,13 +122,13 @@ The "Register Operation - New Entrant Application" feature is for registering op
 
 ### Expected Results
 -  New Entrant Application form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=13340-2186&m=dev&t=NI9Z4bjk0RMG6DoE-1)
-- Clicking "Save and Continue", without completing the required fields for a new facility, triggers form validation errors.
+- Clicking "Save and Continue", without completing the required fields, triggers form validation errors.
 - Clicking "Save and Continue", with completed required fields, directs user to "Register Operation - Operation Representative"
 
 ## Feature: Register Operation - Operation Representative
 
 ### Summary
-Given that I am on the Operation Representative page,
+The "Register Operation - Operation Representative" allows users to assign operation representative(s) to the registering operation.
 When I click on the Operation Representative dropdown,
 Then I see a list of operation representatives
 
@@ -139,12 +139,19 @@ Given that a new contact is added,
 display the empty Contact form to be filled out.
 
 ### Story
-**As an** ,  
-**I want to** ,  
-**So that** .
+**As an** authenticated user with role `industry_user`, `industry_user_admin` on the Operation Representative page,
+**I want to** use the dropdown "Select Existing Contact",  
+**So that** I can select a contact to be assigned as an operation representative.
 
 
 ### Expected Results
+-  Operation Representative form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=13340-2186&m=dev&t=NI9Z4bjk0RMG6DoE-1)
+- Clicking "Save and Continue", without completing the required fields, triggers form validation errors.
+- Clicking "Save Operation Representative", without completing the required fields, triggers form validation errors.
+- Selecting a contact from dropdown "Select Existing Contact" completes the required fields.
+- Clicking "Save Operation Representative", with completed required fields, saves and displays the contact as an operation representative.
+- Selecting a contact from dropdown "Select Existing Contact" and clicking "Save Operation Representative" can be repeated multiple times.
+- Clicking "Save and Continue", with completed required fields, directs user to "Register Operation - Submission"
 
 
 ## Feature: Register Operation - Submission
@@ -160,7 +167,3 @@ display the empty Contact form to be filled out.
 
 ### Expected Results
 
-
-TBD:
-- Operation Information\Opted-in Operation
-- Registration Purpose\Electricity Import Operation

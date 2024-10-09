@@ -63,7 +63,7 @@ The "Register Operation - Facility Information" feature allows authenticated use
 - Clicking "Save and Continue", with completed required fields, saves information and directs user depending on the purpose of the registration:
    - "Opted-in Operation" purpose user is directed to "Register Operation - Opt-in Application"
    - "New Entrant Operation" purpose user is directed to "Register Operation - New Entrant Application"
-   - For other purpose options, user is directed to  "Register Operation - Operation Representative".
+   - For other purpose options, user is directed to "Register Operation - Operation Representative".
 
 
 ### Story for LFO
@@ -93,21 +93,37 @@ The "Register Operation - Facility Information" feature allows authenticated use
 - Clicking "Save and Continue", with completed required fields, saves information and directs user depending on the purpose of the registration:
    - "Opted-in Operation" purpose user is directed to "Register Operation - Opt-in Application"
    - "New Entrant Operation" purpose user is directed to "Register Operation - New Entrant Application"
-   - For other purpose options, user is directed to  "Register Operation - Operation Representative".
+   - For other purpose options, user is directed to "Register Operation - Operation Representative".
 
 ## Feature: Register Operation - Opt-in Application
 
 ### Summary
-The "Register Operation - Opt-in Application" feature is for registering operations with purpose of the registration being "New Entrant Operation", 
+The "Register Operation - Opt-in Application" feature is for registering operations with purpose of the registration being "Opted-in Operation" to apply to be an Opt-in Operation in the B.C. OBPS.
 
 ### Story
 **As an** authenticated user with role `industry_user`, `industry_user_admin` on the Opt-in Application page for an operation with "Opted-in Operation" as the purpose of registration,  
 **I want to** see an opt-in application form,  
-**So that** I can .
+**So that** I can apply to be an Opt-in Operation in the B.C. OBPS.
 
 ### Expected Results
 -  Opt-in Application form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=13340-2186&m=dev&t=NI9Z4bjk0RMG6DoE-1)
 - Clicking "Save and Continue", without completing the required fields for a new facility, triggers form validation errors.
+- Clicking "Save and Continue", with completed required fields, directs user to "Register Operation - Operation Representative"
+
+## Feature: Register Operation - New Entrant Application
+
+### Summary
+The "Register Operation - New Entrant Application" feature is for registering operations with purpose of the registration being "New Entrant Operation" to receive designation as a New Entrant in the B.C. OBPS.
+
+### Story
+**As an** authenticated user with role `industry_user`, `industry_user_admin` on the New Entrant Application page for an operation with "New Entrant Operation" as the purpose of registration,  
+**I want to** see an new entrant application form,  
+**So that** I can receive designation as a New Entrant in the B.C. OBPS.
+
+### Expected Results
+-  New Entrant Application form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=13340-2186&m=dev&t=NI9Z4bjk0RMG6DoE-1)
+- Clicking "Save and Continue", without completing the required fields for a new facility, triggers form validation errors.
+- Clicking "Save and Continue", with completed required fields, directs user to "Register Operation - Operation Representative"
 
 ## Feature: Register Operation - Operation Representative
 

@@ -38,9 +38,9 @@ The "Register Operation - Operation Information" feature allows authenticated us
 - User is directed to "Register Operation - Operation Information" feature from BCIERS dashboard "Register an Operation" link or Registration dashboard "Register an Operation" tile.
 - User can select, or input operation information.
 - Operation information form has required fields, distinguished by an appended "*" character.
-- Field `The purpose of this registration is to register as a:` conditionally triggers required field `Regulated Product Name(s)*` based on value NOT in: "Electricity Import Operation": "Potential Reporting Operation"
+- Field "The purpose of this registration is to register as a*:" conditionally triggers required field "Regulated Product Name(s)*" based on purpose value NOT in: "Electricity Import Operation": "Potential Reporting Operation".
 - Clicking "Save and Continue", without completing the required fields, triggers form validation errors.
-- Clicking "Save and Continue", with completed required fields, saves information and directs user to feature "Register Operation - Facility Information"
+- Clicking "Save and Continue", with completed required fields, saves information and directs user to feature "Register Operation - Facility Information".
 
 
 ## Feature: Register Operation - Facility Information
@@ -56,9 +56,9 @@ The "Register Operation - Facility Information" feature allows authenticated use
 
 ### Expected Results
 - User is directed to "Register Operation - Facility Information" from "Register Operation - Operation Information" button "Save and Continue".
-- User can view facility form with pre-populated values for fields: "Facility Name":"Facility Type"
+- User can view facility form with pre-populated values for fields: "Facility Name":"Facility Type".
 - Clicking "Save and Continue", without completing the required fields for a new facility, triggers form validation errors.
-- Clicking "Save and Continue", with completed required fields, saves information and directs user to feature "Register Operation - Operation Representative"
+- Clicking "Save and Continue", with completed required fields, saves information and directs user to feature "Register Operation - Operation Representative".
 
 
 ### Story for LFO
@@ -81,10 +81,10 @@ The "Register Operation - Facility Information" feature allows authenticated use
 ### Expected Results
 - User is directed to "Register Operation - Facility Information" from "Register Operation - Operation Information" button "Save and Continue".
 - User can view existing facilities for the LFO.
-- If there are no existing facilities message displays: "No facilities to show, add a facility."
+- If there are no existing facilities message displays: "No facilities to show, add a facility".
 - User can add facility information to the LFO.
 - Clicking "Save and Continue", without completing the required fields for a new facility, triggers form validation errors.
-- Clicking "Save and Continue", with completed required fields, saves information and directs user to feature "Register Operation - Operation Representative"
+- Clicking "Save and Continue", with completed required fields, saves information and directs user to feature "Register Operation - Operation Representative".
 
 
 ## Feature: Register Operation - Operation Representative

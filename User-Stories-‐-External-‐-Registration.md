@@ -20,21 +20,21 @@ The "Register Operation - Operation Information" feature allows authenticated us
 
 
 ### Story
-**As an** authenticated user with role `industry_user`, `industry_user_admin` on the first page of the registration form,  
-**I want to** see a dropdown that displays operations that have been added but not yet registered,  
+**As an** authenticated user with role `industry_user`, `industry_user_admin` on the "Operation Information" page of the registration form,  
+**I want to** see a dropdown that displays existing operations that have not yet been registered,  
 **So that** I can select an operation for registration.
 
 **As a** user who has selected an operation from the dropdown,  
 **I want to** see the operation information for the selected operation,  
-**So that** I can review and edit the operation details before completing the registration.
+**So that** I can review and edit the operation details for the selected operation to be registered.
 
 **As a** user who has NOT selected an operation from the dropdown,
 **I want to** enter operation information in the operation information form,  
-**So that** I can fill in the details for a new operation to be registered.
+**So that** I can fill in the operation details for a new operation to be registered.
 
 ### Expected Results
-- Users can select or input operation information.
-- Operation information form has required fields, distinguished by apppended "*" character.
+- Users can select, or input operation information.
+- Operation information form has required fields, distinguished by an appended "*" character.
 - Field `The purpose of this registration is to register as a:` conditionally triggers required field `Regulated Product Name(s)*` based on value NOT in: "Electricity Import Operation": "Potential Reporting Operation"
 - Clicking "Save and Continue", without completing the required fields, triggers form validation errors.
 - Clicking "Save and Continue", with completed required fields, saves information and directs user to feature "Register Operation - Facility Information"

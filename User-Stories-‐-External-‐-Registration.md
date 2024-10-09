@@ -5,7 +5,7 @@ The "Registration- Access" feature allows authorized users to enter the Registra
 
 ### Story
 **As an** authenticated user with role `industry_user`, `industry_user_admin`,  
-**I want to** access the Registration section via a BCIERS dashboard tile,  
+**I want to** access the Registration section via a BCIERS dashboard tile or link,  
 **So that** I can manage registration tasks related to registration of operations.
 
 
@@ -35,7 +35,7 @@ The "Register Operation - Operation Information" feature allows authenticated us
 
 
 ### Expected Results
-- User is directed to "Register Operation - Operation Information" feature from BCIERS dashboard "Register an Operation" link or Registration dashboard "Register an Operation" tile.
+- User is directed to "Register Operation - Operation Information" feature from BCIERS dashboard's "Register an Operation" link or from Registration dashboard's "Register an Operation" tile or from "Administration\Operations\Add and Register an Operation" button.
 - Operation information form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=13340-2186&m=dev&t=NI9Z4bjk0RMG6DoE-1)
 - User can select, or input operation information.
 - Operation information form has required fields, distinguished by an appended "*" character.

@@ -108,7 +108,7 @@ The "Register Operation - Opt-in Application" feature is for registering operati
 ### Expected Results
 -  Opt-in Application form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=13340-2186&m=dev&t=NI9Z4bjk0RMG6DoE-1)
 - Clicking "Save and Continue", without completing the required fields, triggers form validation errors.
-- Clicking "Save and Continue", with completed required fields, directs user to "Register Operation - Operation Representative"
+- Clicking "Save and Continue", with completed required fields, saves the information and directs user to "Register Operation - Operation Representative"
 
 ## Feature: Register Operation - New Entrant Application
 
@@ -123,20 +123,13 @@ The "Register Operation - New Entrant Application" feature is for registering op
 ### Expected Results
 -  New Entrant Application form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=13340-2186&m=dev&t=NI9Z4bjk0RMG6DoE-1)
 - Clicking "Save and Continue", without completing the required fields, triggers form validation errors.
-- Clicking "Save and Continue", with completed required fields, directs user to "Register Operation - Operation Representative"
+- Clicking "Save and Continue", with completed required fields, saves the information and directs user to "Register Operation - Operation Representative"
 
 ## Feature: Register Operation - Operation Representative
 
 ### Summary
-The "Register Operation - Operation Representative" allows users to assign operation representative(s) to the registering operation.
-When I click on the Operation Representative dropdown,
-Then I see a list of operation representatives
+The "Register Operation - Operation Representative" feature allows users to assign operation representative(s) to the registering operation.
 
-Given that a contact is selected,
-display the Contact form of the selected contact for review.
-
-Given that a new contact is added,
-display the empty Contact form to be filled out.
 
 ### Story
 **As an** authenticated user with role `industry_user`, `industry_user_admin` on the Operation Representative page,
@@ -151,19 +144,22 @@ display the empty Contact form to be filled out.
 - Selecting a contact from dropdown "Select Existing Contact" completes the required fields.
 - Clicking "Save Operation Representative", with completed required fields, saves and displays the contact as an operation representative.
 - Selecting a contact from dropdown "Select Existing Contact" and clicking "Save Operation Representative" can be repeated multiple times.
-- Clicking "Save and Continue", with completed required fields, directs user to "Register Operation - Submission"
+- Clicking "Save and Continue", with completed required fields, saves the information and directs user to "Register Operation - Submission"
 
 
 ## Feature: Register Operation - Submission
 
 ### Summary
-
+The "Register Operation - Submission" feature allows users to confirm understanding and agreement with the with the conditions of registering an operation.
 
 ### Story
-**As an** ,  
-**I want to** ,  
-**So that** .
+**As an** authenticated user with role `industry_user`, `industry_user_admin` on the Submission page, 
+**I want to** complete the submission form,  
+**So that** the submission button is enabled, and I can submit my registration.
 
 
 ### Expected Results
-
+-  Operation Representative form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=13340-2186&m=dev&t=NI9Z4bjk0RMG6DoE-1)
+- The "Submit" button, without completing the required fields, is disabled.
+- The "Submit" button, with completing the required fields, is enabled.
+- Clicking "Submit" displays message "Registration complete...".

@@ -16,7 +16,7 @@ The "Administration - Access" feature allows authorized users to enter the Admin
 ## Feature: Contacts - View
 
 ### Summary
-The "Contacts - View" feature allows authenticated users to efficiently locate and manage contact information.
+The "Contacts - View" feature allows authenticated users to locate and manage contact information.
 
 ### Story
 **As an** authenticated user with `industry_user_admin` role, or `industry_user` role with access to an operator,  
@@ -84,7 +84,7 @@ The "Contacts - Contact - Edit" feature allows authenticated users to edit exist
 ## Feature: Facilities - View
 
 ### Summary
-The "Facilities - View" feature allows authenticated users to efficiently locate and manage facility information.
+The "Facilities - View" feature allows authenticated users to locate and manage facility information.
 
 ### Story
 **As an** authorized user with `industry_user_admin` role, or `industry_user` role with access to an operator,  
@@ -155,7 +155,7 @@ The "Facilities - Facility - Edit" feature allows authenticated users to edit ex
 ## Feature: Operations - View
 
 ### Summary
-The "Operations - View" feature allows authenticated users to efficiently locate and manage operation information.
+The "Operations - View" feature allows authenticated users to locate and manage operation information.
 
 ### Story
 **As an** authorized user with `industry_user_admin` role, or `industry_user` role with access to an operator,  
@@ -251,3 +251,21 @@ The "Operator - View" feature allows authenticated users with approved access to
 ### Expected Results
 - Clicking "My Operator" dashboard tile directs to form in read-mode.
 - Form displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=15414-4601&t=WndKz3L7DSBKHPBo-4)
+
+
+
+## Feature: Users and Access Requests - View
+
+### Summary
+The "Users and Access Requests - View" feature allows authenticated users to locate and manage users and user access requests.
+
+### Story
+**As an** authenticated user with `industry_user_admin` role,  
+**I want to** view a users and user access grid with a filterable and searchable list of users and user requests,  
+**So that** I can easily find and manage information.
+
+### Expected Results
+- Clicking "Users and User Access" dashboard tile directs to the users and user access grid.
+- The grid displays as [designed](https://www.figma.com/design/LsDmLDCdnJqI8UahyqvOD8/BCIERS-Designs?node-id=18084-6815&t=eSq3JnHjljdh4HX0-4)
+- The grid includes functionality for filtering and searching through the list.
+- The grid has column actions: "User Role":"Approve":"Decline"

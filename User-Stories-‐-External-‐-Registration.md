@@ -35,6 +35,7 @@ The "Register Operation - Operation Information" feature allows authenticated us
 
 
 ### Expected Results
+- User is directed to "Register Operation - Operation Information" feature from BCIERS dashboard "Register an Oeration" link or Registration dashboard  "Register an Oeration" tile.
 - User can select, or input operation information.
 - Operation information form has required fields, distinguished by an appended "*" character.
 - Field `The purpose of this registration is to register as a:` conditionally triggers required field `Regulated Product Name(s)*` based on value NOT in: "Electricity Import Operation": "Potential Reporting Operation"

@@ -270,5 +270,5 @@ The "Users and Access Requests - View" feature allows authenticated users to loc
 - The grid has column cell actions: "User Role":"Approve":"Decline"
 - For requests with status "Pending" column cell actions allow:
    - "User Role" - can set role to: "Admin":"Reporter"
-   -"Approve" - sets request status: "Approved"
-   -"Decline" - sets request status: "Declined"
+   - "Approve" - sets request status to: "Approved"
+   - "Decline" - sets request status to: "Declined"

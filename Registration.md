@@ -8,17 +8,21 @@
 
 When registering an operation, external users must specify what category or "registration purpose" their operation falls under. The registration purpose selected determines some of the data fields shown later in the registration workflow.
 
-In the UI, a user will only be permitted to select exactly one option for registration purpose. However, in the BCIERS database multiple registration purposes will likely be applied, based on the diagram below.
+A user will only be permitted to select exactly one option for registration purpose. The selected registration purpose will be saved in the pertinent operation's data.
 
-<img width="856" alt="Screenshot 2024-09-09 at 10 29 28 AM" src="https://github.com/user-attachments/assets/a05d20e8-258c-4bb3-81aa-bff237e23495">
+The diagram below describes the relationships between the 6 available options for registration purpose. For example, any operation that is registered as "OBPS Regulated Operation" can also be considered a Reporting Operation. 
 
-For example, an external user who registers their operation as a "New Entrant" will only see "New Entrant" under "Registration Purpose" in the Operation info page, but in the database, the operation in question will be categorized as all of "New Entrant", "OBPS Regulated", and "Reporting". An operation registered as an Electricity Import Operation ("EIO") will be categorized as both "EIO" and "Reporting" in the database. The intention of this is to simplify the registration process for external users who may not fully understand the different registration categories. 
+<img width="856" alt="Screenshot 2024-09-09 at 10 29 28 AM" src="https://github.com/user-attachments/assets/a05d20e8-258c-4bb3-81aa-bff237e23495"> 
 
 All operations categorized as "Reporting" operations will be expected to submit annual emissions reports.
 
 ### Electricity Import Operations (EIOs)
 
 Users who select "EIO" as their Registration Purpose will be shown a simplified version of the registration workflow that doesn't prompt them for Facility Information (to avoid confusion on the part of external users), since EIOs don't have facilities. However, when an EIO is registered, a facility for the operation will be created in the BCIERS database, largely using the operation's information. This is necessary because the Reporting module relies on facility information when constructing reporting forms.
+
+### Opted-in Operations
+
+If an industry user selects "Opted-in Operation" as their operation's registration purpose, a related record called `OptedInOperationDetail` will be created and stored in the database, for the purpose of storing their responses to questions specific to opted-in operations. There is also an `opt_in` boolean flag on the operation record that will be set to `True` for operations registered as Opted-In. This is for the purpose of making filtering opted-in operations in Metabase more user-friendly.
 
 # Report an Event
 

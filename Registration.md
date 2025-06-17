@@ -1,12 +1,12 @@
 # Register an Operation
 
 * a multi-step form has been created to guide external users through the registration process. Only operations that aren't yet fully registered will be listed as options from the operation dropdown. If an operator wants to update information about a registered operation, they must do so via the "Operations" tile in the Administration module
-* internal users do not need to "Approve" or "Decline" operation registrations, but they do need to issue BORO IDs and BCGHG IDs to registered operations (that don't already have one) by manually clicking buttons in the operation's registration form. (i.e., these numbers will not be automatically issued upon the external user's completion of the registration form, but will be auto-generated once the internal user reviews the registration form and confirms they want to issue a BORO ID and/or BCGHG ID to the operation)
+* internal users do not need to "Approve" or "Decline" operation registrations, but they do need to issue BORO IDs and BCGHG IDs to registered operations (that don't already have one) by manually clicking buttons in the operation's registration form. (i.e., these numbers will not be automatically issued upon the external user's completion of the registration form, but will be auto-generated once the internal user reviews the registration form and confirms they want to issue a BORO ID and/or BCGHG ID to the operation). Only users with the role of "cas_director" will have the option to assign BORO or BCGHG IDs
 * an operation only needs to be registered once. If an operation is transferred to another operator, the operation will still be considered "registered" under the new operator
 
 ## Registration Purpose
 
-When registering an operation, external users must specify what category or "registration purpose" their operation falls under. The registration purpose selected determines some of the data fields shown later in the registration workflow.
+When registering an operation, external users must specify what category or "registration purpose" their operation falls under. The registration purpose selected determines some of the data fields shown later in the registration workflow (as well as affecting the fields in the annual report in Reporting).
 
 A user will only be permitted to select exactly one option for registration purpose. The selected registration purpose will be saved in the pertinent operation's data.
 

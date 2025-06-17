@@ -70,3 +70,32 @@ A "Contact" is a generic term for a person who works for an operator. They may o
 * lists all external users associated with the relevant operator
 * users with the app role of "industry_admin" can manage user access levels, including declining an access request (so that the requestor has no permissions for the operator at all), assigning the role of "reporter" (has access to everything except User Access Requests), or the role of "admin" (has access to everything)
 * note that the roles assigned to a user are entirely separate from the roles assigned to a contact
+
+# Report an Event
+
+Per GGERR, all operators are expected to report to BCIERS any of the following events within 30 days of their occurrence.
+
+## Closures, Temporary Shutdowns, & Restarts
+_not yet implemented_
+
+* can apply to either an entire operation or to one or more facilities within an operation. If multiple facilities are selected, they must all be within the same LFO
+* in the database, events have separate columns for operation ID and facility IDs. Only one of these fields will ever be populated, indicating whether the event is at the operation-level or the facility-level
+* each event type has a separate form and is expected to be filled out by the external user only - no action is required by IRC staff, although they can view the data submitted in these forms from all operators
+* in order for a Restart event to be created, there must first be a corresponding Temporary Shutdown or Closure event
+
+## Transfers
+
+* can apply to either an entire operation or to one or more facilities within an operation. If multiple facilities are selected, they must all be within the same LFO
+* if operation is being transferred, the assigned BORO ID for the operation will also be transferred over to the receiving operator
+
+Current Process:
+* industry user emails GHG Regulator to inform them of a transfer. Once all details about the transfer have been confirmed, an internal user (either cas_admin or cas_analyst) creates a new Transfer in the UI, including the "effective date" of the transfer.
+* if the effective date of the transfer is in the past, the transfer will take effect immediately. Otherwise, a cron job runs daily in Openshift that checks for pending transfers that should be implemented (i.e., the effective date matches today's date)
+* once a transfer has been completed, the new operator will see the transferred operation/facility in their Admin module, and the old operator won't see it at all. However, the old operator should still see partial data for their transferred operations/facilities in the Reporting module.
+
+Envisioned Future Process:
+
+* guidance that IRC will be circulating to external users is that both operators involved in a transfer are expected to submit a transfer form (i.e., there will be 2 forms submitted for each transfer event)
+* operators submit transfer form to request the transfer of an entity. IRC staff review the data submitted in the forms, then fill out an additional form either confirming which facilities/operations are to be transferred, or "completing" (i.e., not transferring) the entities
+* if an entire LFO is being transferred to another operator, the external users only need to select the operation being transferred, not the individual facilities within the LFO
+* an operator is only permitted to have a maximum of 1 LFO, so if a facility is being transferred to another operator, the receiving operation can be inferred based on the operator receiving the facility

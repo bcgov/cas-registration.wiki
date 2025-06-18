@@ -68,7 +68,8 @@ A "Contact" is a generic term for a person who works for an operator. They may o
 # User Access Requests
 
 * lists all external users associated with the relevant operator
-* users with the app role of "industry_admin" can manage user access levels, including declining an access request (so that the requestor has no permissions for the operator at all), assigning the role of "reporter" (has access to everything except User Access Requests), or the role of "admin" (has access to everything)
+* users with the app role of "industry_admin" can manage industry user access levels, including declining an access request (so that the requestor has no permissions for the operator at all), assigning the role of "reporter" (has access to everything except User Access Requests), or the role of "admin" (has access to everything). 
+* standard procedure is that internal users approve the first user access request for a SWRS-imported operator (who will automatically receive admin rights), and then all subsequent requests to access that operator should be managed by the operator's admin/s (assigning roles of reporter or admin; removing access rights entirely). Industry admins cannot remove their own access, so an operator should always have at least 1 admin. However, in cases where an operator is locked out because their only admin has left the company, internal users can also access user requests for an operator to assign someone new as admin.
 * note that the roles assigned to a user are entirely separate from the roles assigned to a contact
 
 # Report an Event

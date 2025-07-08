@@ -52,6 +52,10 @@ An operator can have 0, 1, or multiple parent companies. The parent compan(y)/(i
 
 A "Contact" is a generic term for a person who works for an operator. They may or may not be a BCIERS user. A contact can be assigned zero-to-many roles within BCIERS across modules. A contact can be soft-deleted from BCIERS (for example, if they no longer work for the operator) but before deletion, they must be unassigned from all places where they have been assigned a role. This could mean that another contact needs to be assigned as their replacement (if the contact to be deleted was the only one assigned to that role).
 
+BCIERS enforces the rule that a contact's email address must be unique **at the operator level**. This means that the same email address can be used for contacts in different operators, but duplicate email addresses are not allowed for contacts within the same operator. This decision was made in order to reduce the possibility of data duplication, thus preserving data quality in the database. It also improves usability in the frontend by preventing duplicate contacts within an operator (the email address field is the easiest single point of data to compare against when checking for duplication). When industry users are selecting from their list of contacts to assign someone to a role, only part of the contact data is displayed in the dropdown list. By reducing duplication of contact data we can make the selection of a contact more straightforward and less error-prone. 
+
+### Roles that Contacts can be assigned to:
+
 #### Registration
 
 * Operation Representative - assigned at the operation level. An operation must have at least 1 assigned Operation Representative, but can have multiple assigned at the same time

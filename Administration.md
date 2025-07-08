@@ -50,7 +50,7 @@ An operator can have 0, 1, or multiple parent companies. The parent compan(y)/(i
 
 # Contacts
 
-A "Contact" is a generic term for a person who works for an operator. They may or may not be a BCIERS user. A contact can be assigned zero-to-many roles within BCIERS across modules. A contact can be soft-deleted from BCIERS (for example, if they no longer work for the operator) but before deletion, they must be unassigned from all places where they have been assigned a role. This could mean that another contact needs to be assigned as their replacement.
+A "Contact" is a generic term for a person who works for an operator. They may or may not be a BCIERS user. A contact can be assigned zero-to-many roles within BCIERS across modules. A contact can be soft-deleted from BCIERS (for example, if they no longer work for the operator) but before deletion, they must be unassigned from all places where they have been assigned a role. This could mean that another contact needs to be assigned as their replacement (if the contact to be deleted was the only one assigned to that role).
 
 #### Registration
 

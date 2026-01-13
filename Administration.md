@@ -95,7 +95,7 @@ _not yet implemented_
 * if operation is being transferred, the assigned BORO ID for the operation will also be transferred over to the receiving operator
 
 Current Process:
-* industry user emails GHG Regulator to inform them of a transfer. Once all details about the transfer have been confirmed, an internal user (either cas_admin or cas_analyst) creates a new Transfer in the UI, including the "effective date" of the transfer.
+* industry user emails GHG Regulator to inform them of a transfer. Once all details about the transfer have been confirmed, an internal user (either cas_admin or cas_director) creates a new Transfer in the UI, including the "effective date" of the transfer.
 * if the effective date of the transfer is in the past, the transfer will take effect immediately. Otherwise, a cron job runs daily in Openshift that checks for pending transfers that should be implemented (i.e., the effective date matches today's date)
 * once a transfer has been completed, the new operator will see the transferred operation/facility in their Admin module, and the old operator won't see it at all. However, the old operator should still see partial data for their transferred operations/facilities in the Reporting module.
 

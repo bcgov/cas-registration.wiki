@@ -64,7 +64,8 @@ BCIERS enforces the rule that a contact's email address must be unique **at the 
 
 * Person Responsible for Reporting - assigned for each emissions report (per operation, per reporting year)
 
-#### Instructions for Users Changing Emails
+#### Instructions for Users Editing or Deleting Contacts
+
 If you wish to edit Contact Information, please follow these steps.
 
 1. Go to the BCIERS Administration module 
@@ -80,8 +81,18 @@ To delete a contact, please note that only users with the Admin role in BCIERS h
 2. Click Contacts
 3. Click View Details on the contact you wish to delete
 4. Ensure that the contact's Places Assigned is None
-4.1 If the contact is assigned as an operation representative, you must replace the operation representative with another contact first before you can delete this contact. To do so, click the operation name, click edit, and remove this contact as the operation representative. Then, return to the Contact Information page and ensure that the contact's Places Assigned is now None.
+<img width="1442" height="500" alt="image" src="https://github.com/user-attachments/assets/11980dbe-35e6-4f60-a622-b10d709b7ab5" />
+4.1 If the contact is assigned as an operation representative, you must replace the operation representative with another contact first before you can delete this contact. 
+To replace an operation representative:
+4.2 Click the operation name
+<img width="1700" height="606" alt="image" src="https://github.com/user-attachments/assets/93185fd5-0d06-46e1-8f3e-d992a6e4a715" />
+4.3 Click edit, and remove this contact as the operation representative. 
+<img width="449" height="152" alt="image" src="https://github.com/user-attachments/assets/28d0a3ad-356a-4a1f-8bbd-b7ccc3c42981" />
+4.4 Then, return to the Contact Information page and ensure that the contact's Places Assigned is now None.
+<img width="1004" height="506" alt="image" src="https://github.com/user-attachments/assets/ee786798-2ff6-41cb-8238-923bfac275cf" />
 5. Given that the contact's Places Assigned is None, click Delete Contact. 
+<img width="1640" height="152" alt="image" src="https://github.com/user-attachments/assets/2951a9b7-35d5-4367-bc90-6e490dde9fe0" />
+
 
 
 # User Access Requests

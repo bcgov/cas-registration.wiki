@@ -64,10 +64,25 @@ BCIERS enforces the rule that a contact's email address must be unique **at the 
 
 * Person Responsible for Reporting - assigned for each emissions report (per operation, per reporting year)
 
-#### COAM
+#### Instructions for Users Changing Emails
+If you wish to edit Contact Information, please follow these steps.
 
-* Primary Account Representative
-* Secondary Account Representative
+1. Go to the BCIERS Administration module 
+2. Click Contacts
+3. Click View Details on the contact you wish to edit
+4. Click Edit to edit any information on the contact
+5. Click Save
+5.1 If you get an error "The email is in use by another contact. Please use a different email address.", but you would like this contact to use this email, then first delete the other contact that is using this email.
+
+To delete a contact, please note that only users with the Admin role in BCIERS have permission to do so. If your role is a reporter, please ask an Admin to complete the following steps, or request them to assign you as an Admin.
+
+1. Go to the BCIERS Administration module 
+2. Click Contacts
+3. Click View Details on the contact you wish to delete
+4. Ensure that the contact's Places Assigned is None
+4.1 If the contact is assigned as an operation representative, you must replace the operation representative with another contact first before you can delete this contact. To do so, click the operation name, click edit, and remove this contact as the operation representative. Then, return to the Contact Information page and ensure that the contact's Places Assigned is now None.
+5. Given that the contact's Places Assigned is None, click Delete Contact. 
+
 
 # User Access Requests
 

@@ -64,7 +64,7 @@ BCIERS enforces the rule that a contact's email address must be unique **at the 
 
 * Person Responsible for Reporting - assigned for each emissions report (per operation, per reporting year)
 
-#### Instructions for Users Editing or Deleting Contacts
+### Instructions for Users Editing or Deleting Contacts
 
 If you wish to edit Contact Information, please follow these steps.
 

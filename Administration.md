@@ -86,8 +86,10 @@ To delete a contact, please note that only users with the Admin role in BCIERS h
 To replace an operation representative:
 4.2 Click the operation name
 <img width="1700" height="606" alt="image" src="https://github.com/user-attachments/assets/93185fd5-0d06-46e1-8f3e-d992a6e4a715" />
+
 4.3 Click edit, and remove this contact as the operation representative. 
 <img width="449" height="152" alt="image" src="https://github.com/user-attachments/assets/28d0a3ad-356a-4a1f-8bbd-b7ccc3c42981" />
+
 4.4 Then, return to the Contact Information page and ensure that the contact's Places Assigned is now None.
 <img width="1004" height="506" alt="image" src="https://github.com/user-attachments/assets/ee786798-2ff6-41cb-8238-923bfac275cf" />
 5. Given that the contact's Places Assigned is None, click Delete Contact. 

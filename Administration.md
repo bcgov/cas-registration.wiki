@@ -75,7 +75,7 @@ If you wish to edit Contact Information, please follow these steps.
 4. Click Edit to edit any information on the contact
 5. Click Save. If you get an error "The email is in use by another contact. Please use a different email address.", but you would like this contact to use this email, then first delete the other contact that is using this email.
 
-To delete a contact, please note that only users with the Admin role in BCIERS have permission to do so. If your role is a reporter, please ask an Admin to complete the following steps, or request them to assign you as an Admin.
+To delete a contact, please note that only users with the Admin role in BCIERS have permission to do so. If your user role is a Reporter, please ask an Admin to complete the following steps, or request them to assign you as an Admin. 
 
 1. Go to the BCIERS Administration module 
 2. Click Contacts
